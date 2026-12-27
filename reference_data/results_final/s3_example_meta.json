@@ -1,0 +1,18 @@
+{
+  "orbit_id_A": 143596,
+  "label_A": "O386(1.0)",
+  "m3_A": 1.0,
+  "L12_A": 260,
+  "L13_A": 275,
+  "L23_A": 275,
+  "orbit_id_B": 146794,
+  "label_B": "O20(1.6)",
+  "m3_B": 1.6,
+  "L12_B": -9,
+  "L13_B": -16,
+  "L23_B": -16,
+  "delta_L12_abs": 269,
+  "reduced_word_compact": "(12)^10",
+  "reduced_word_char_len": 7,
+  "criterion": "Maximum |Delta Lk12| among all-three-resolved MS-converged census orbits (excluding Fig 2B/2C pairs) sharing the exact reduced_topological_sequence string across distinct m3 slices"
+}

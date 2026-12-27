@@ -1,0 +1,534 @@
+{
+  "by_pair_gates_all_247_points": {
+    "pair12": {
+      "certified_k": 205,
+      "n_total": 247,
+      "mutually_exclusive": {
+        "certified": 205,
+        "fail_cerr_gate_priority": 29,
+        "pass_cerr_fail_dp": 13,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "cerr_pass_n_all247": 218,
+      "dp_pass_n_all247": 234,
+      "both_cerr_and_dp_pass_n": 205,
+      "multiview_refusal_among_both_pass": 0,
+      "dpoly_min_on_dp_fail_points": 5.83549822269536e-10,
+      "dpoly_max_on_dp_fail_points": 1.960976806547048e-05
+    },
+    "pair13": {
+      "certified_k": 218,
+      "n_total": 247,
+      "mutually_exclusive": {
+        "certified": 218,
+        "fail_cerr_gate_priority": 29,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "cerr_pass_n_all247": 218,
+      "dp_pass_n_all247": 247,
+      "both_cerr_and_dp_pass_n": 218,
+      "multiview_refusal_among_both_pass": 0,
+      "dpoly_min_on_dp_fail_points": null,
+      "dpoly_max_on_dp_fail_points": null
+    },
+    "pair23": {
+      "certified_k": 214,
+      "n_total": 247,
+      "mutually_exclusive": {
+        "certified": 214,
+        "fail_cerr_gate_priority": 29,
+        "pass_cerr_fail_dp": 4,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "cerr_pass_n_all247": 218,
+      "dp_pass_n_all247": 243,
+      "both_cerr_and_dp_pass_n": 214,
+      "multiview_refusal_among_both_pass": 0,
+      "dpoly_min_on_dp_fail_points": 3.2035249881935846e-06,
+      "dpoly_max_on_dp_fail_points": 1.3083503964702496e-05
+    }
+  },
+  "non_all3_contiguous_runs": [
+    {
+      "run_index_1based": 1,
+      "n_consecutive_not_all3_cert": 4,
+      "m3_first": 0.9988429922603252,
+      "m3_last": 0.9989168438181768,
+      "left_neighbor_m3": 0.9988183750743748,
+      "right_neighbor_m3": 0.9989414610041274,
+      "left_all3_triple": [
+        44,
+        -28,
+        52
+      ],
+      "right_all3_triple": [
+        44,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 4,
+        "fail_cerr_gate_priority": 0,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 4,
+        "fail_cerr_gate_priority": 0,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 0,
+        "pass_cerr_fail_dp": 4,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 0.0005199688303047546,
+        "13": 0.006358523071921932,
+        "23": 3.2035249881935846e-06
+      },
+      "dpoly_max_by_pair": {
+        "12": 0.0005277596377854516,
+        "13": 0.006385400972276777,
+        "23": 1.3083503964702496e-05
+      },
+      "close_err_min": 7.179205536206721e-10,
+      "close_err_max": 7.637835535686381e-10
+    },
+    {
+      "run_index_1based": 2,
+      "n_consecutive_not_all3_cert": 13,
+      "m3_first": 1.0030894931219139,
+      "m3_last": 1.0033884763272602,
+      "left_neighbor_m3": 1.0030645778548015,
+      "right_neighbor_m3": 1.0034133915943724,
+      "left_all3_triple": [
+        44,
+        -28,
+        44
+      ],
+      "right_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 0,
+        "pass_cerr_fail_dp": 13,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 13,
+        "fail_cerr_gate_priority": 0,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 13,
+        "fail_cerr_gate_priority": 0,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 5.83549822269536e-10,
+        "13": 0.00423792854619651,
+        "23": 0.0015272746930672138
+      },
+      "dpoly_max_by_pair": {
+        "12": 1.960976806547048e-05,
+        "13": 0.004462367376104901,
+        "23": 0.0016379807522770428
+      },
+      "close_err_min": 3.77874702331404e-10,
+      "close_err_max": 1.3285328191427145e-08
+    },
+    {
+      "run_index_1based": 3,
+      "n_consecutive_not_all3_cert": 1,
+      "m3_first": 1.0036376289983824,
+      "m3_last": 1.0036376289983824,
+      "left_neighbor_m3": 1.00361271373127,
+      "right_neighbor_m3": 1.0036625442654945,
+      "left_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "right_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 5.2448912279685087e-05,
+        "13": 0.0040507270150303,
+        "23": 0.0017302141532255712
+      },
+      "dpoly_max_by_pair": {
+        "12": 5.2448912279685087e-05,
+        "13": 0.0040507270150303,
+        "23": 0.0017302141532255712
+      },
+      "close_err_min": 1.3468832938080477e-06,
+      "close_err_max": 1.3468832938080477e-06
+    },
+    {
+      "run_index_1based": 4,
+      "n_consecutive_not_all3_cert": 1,
+      "m3_first": 1.0036874595326069,
+      "m3_last": 1.0036874595326069,
+      "left_neighbor_m3": 1.0036625442654945,
+      "right_neighbor_m3": 1.003712374799719,
+      "left_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "right_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 5.9144255368504075e-05,
+        "13": 0.004013301511371495,
+        "23": 0.0017487499250569427
+      },
+      "dpoly_max_by_pair": {
+        "12": 5.9144255368504075e-05,
+        "13": 0.004013301511371495,
+        "23": 0.0017487499250569427
+      },
+      "close_err_min": 1.333334423480011e-06,
+      "close_err_max": 1.333334423480011e-06
+    },
+    {
+      "run_index_1based": 5,
+      "n_consecutive_not_all3_cert": 1,
+      "m3_first": 1.003737290066831,
+      "m3_last": 1.003737290066831,
+      "left_neighbor_m3": 1.003712374799719,
+      "right_neighbor_m3": 1.0037622053339434,
+      "left_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "right_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 6.585177295844321e-05,
+        "13": 0.003975765409404967,
+        "23": 0.0017672934167170182
+      },
+      "dpoly_max_by_pair": {
+        "12": 6.585177295844321e-05,
+        "13": 0.003975765409404967,
+        "23": 0.0017672934167170182
+      },
+      "close_err_min": 1.3131602022582204e-06,
+      "close_err_max": 1.3131602022582204e-06
+    },
+    {
+      "run_index_1based": 6,
+      "n_consecutive_not_all3_cert": 1,
+      "m3_first": 1.0037871206010556,
+      "m3_last": 1.0037871206010556,
+      "left_neighbor_m3": 1.0037622053339434,
+      "right_neighbor_m3": 1.0038120358681677,
+      "left_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "right_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 7.257150897527671e-05,
+        "13": 0.003938252608393504,
+        "23": 0.0017858446944356012
+      },
+      "dpoly_max_by_pair": {
+        "12": 7.257150897527671e-05,
+        "13": 0.003938252608393504,
+        "23": 0.0017858446944356012
+      },
+      "close_err_min": 1.286137655320231e-06,
+      "close_err_max": 1.286137655320231e-06
+    },
+    {
+      "run_index_1based": 7,
+      "n_consecutive_not_all3_cert": 1,
+      "m3_first": 1.00383695113528,
+      "m3_last": 1.00383695113528,
+      "left_neighbor_m3": 1.0038120358681677,
+      "right_neighbor_m3": 1.0038618664023922,
+      "left_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "right_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 7.930358365989523e-05,
+        "13": 0.003900439115874506,
+        "23": 0.0018044039203646567
+      },
+      "dpoly_max_by_pair": {
+        "12": 7.930358365989523e-05,
+        "13": 0.003900439115874506,
+        "23": 0.0018044039203646567
+      },
+      "close_err_min": 1.2518952033321027e-06,
+      "close_err_max": 1.2518952033321027e-06
+    },
+    {
+      "run_index_1based": 8,
+      "n_consecutive_not_all3_cert": 1,
+      "m3_first": 1.0038867816695045,
+      "m3_last": 1.0038867816695045,
+      "left_neighbor_m3": 1.0038618664023922,
+      "right_neighbor_m3": 1.0039116969366166,
+      "left_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "right_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 8.604811029560377e-05,
+        "13": 0.003863658120467818,
+        "23": 0.0018229712352985745
+      },
+      "dpoly_max_by_pair": {
+        "12": 8.604811029560377e-05,
+        "13": 0.003863658120467818,
+        "23": 0.0018229712352985745
+      },
+      "close_err_min": 1.2101536661052698e-06,
+      "close_err_max": 1.2101536661052698e-06
+    },
+    {
+      "run_index_1based": 9,
+      "n_consecutive_not_all3_cert": 1,
+      "m3_first": 1.0039366122037288,
+      "m3_last": 1.0039366122037288,
+      "left_neighbor_m3": 1.0039116969366166,
+      "right_neighbor_m3": 1.003961527470841,
+      "left_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "right_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 1,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 9.280804898118336e-05,
+        "13": 0.003826193884803902,
+        "23": 0.0018415503102787482
+      },
+      "dpoly_max_by_pair": {
+        "12": 9.280804898118336e-05,
+        "13": 0.003826193884803902,
+        "23": 0.0018415503102787482
+      },
+      "close_err_min": 1.1559597015759473e-06,
+      "close_err_max": 1.1559597015759473e-06
+    },
+    {
+      "run_index_1based": 10,
+      "n_consecutive_not_all3_cert": 22,
+      "m3_first": 1.0039864427379532,
+      "m3_last": 1.0045096633473096,
+      "left_neighbor_m3": 1.003961527470841,
+      "right_neighbor_m3": null,
+      "left_all3_triple": [
+        52,
+        -28,
+        44
+      ],
+      "right_all3_triple": null,
+      "pair12_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 22,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair13_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 22,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "pair23_counts": {
+        "certified": 0,
+        "fail_cerr_gate_priority": 22,
+        "pass_cerr_fail_dp": 0,
+        "pass_cerr_pass_dp_fail_multiview": 0
+      },
+      "dpoly_min_by_pair": {
+        "12": 9.957938207401697e-05,
+        "13": 0.003377669496601104,
+        "23": 0.0018601360579644016
+      },
+      "dpoly_max_by_pair": {
+        "12": 0.0001631020969561209,
+        "13": 0.0037885828724163574,
+        "23": 0.0020461017222209218
+      },
+      "close_err_min": 2.608411948266405e-07,
+      "close_err_max": 1.9403302862675343e-06
+    }
+  ],
+  "close_err_max_all247": 1.9403302862675343e-06,
+  "close_err_max_on_certified_any_point_count": 218,
+  "close_err_max_over_points_with_ge1_certified_pair": 1.5273674001797212e-08,
+  "note": "fail_cerr_gate_priority = non-certified pair-point with close_err >= 1e-7 (regardless of dp). pass_cerr_fail_dp = close_err < 1e-7 and dp <= 2e-5 and not certified. pass_cerr_pass_dp_fail_multiview = close_err < 1e-7 and dp > 2e-5 yet poly_lk_certified returned ok=False so not certified."
+}

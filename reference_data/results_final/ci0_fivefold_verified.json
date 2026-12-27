@@ -1,0 +1,69 @@
+{
+  "definition_note": "Mutually exclusive fivefold partition over the 247 m3 points sorted by m3. C1: all three pairs certified. C2: inside L23 corridor, only pair 23 uncertified (dp23 < 2e-5 while dp12>2e-5, dp13>2e-5, cerr<1e-7, pairs 12 and 13 certified). C3: inside L12 corridor, only pair 12 uncertified (dp12 < 2e-5 while dp13>2e-5, dp23>2e-5, cerr<1e-7, pairs 13 and 23 certified). C4: 7 isolated single points on right side failing only cerr gate (dp all > 2e-5) flanked on both sides by certified points with identical triple (52,-28,44). C5: 22 terminal tail points beyond last certified point m3=1.003961527 failing only cerr gate (dp all > 2e-5).",
+  "C1_all3_certified": {
+    "n": 201,
+    "m3_min": 0.9983998829132158,
+    "m3_max": 1.003961527470841,
+    "cerr_min": 2.645385686725663e-10,
+    "cerr_max": 1.5273674001797212e-08,
+    "dp12_min": 2.275543118725054e-05,
+    "dp12_max": 0.0005741281679405906,
+    "dp13_min": 0.003808187389804555,
+    "dp13_max": 0.006772196627637892,
+    "dp23_min": 2.064929390075939e-05,
+    "dp23_max": 0.0018512525904045994
+  },
+  "C2_only_pair23_uncertified_corridor": {
+    "n": 4,
+    "m3_min": 0.9988429922603252,
+    "m3_max": 0.9989168438181768,
+    "cerr_min": 7.179205536206721e-10,
+    "cerr_max": 7.637835535686381e-10,
+    "dp12_min": 0.0005199688303047546,
+    "dp12_max": 0.0005277596377854516,
+    "dp13_min": 0.006358523071921932,
+    "dp13_max": 0.006385400972276777,
+    "dp23_min": 3.2035249881935846e-06,
+    "dp23_max": 1.3083503964702496e-05
+  },
+  "C3_only_pair12_uncertified_corridor": {
+    "n": 13,
+    "m3_min": 1.0030894931219139,
+    "m3_max": 1.0033884763272602,
+    "cerr_min": 3.77874702331404e-10,
+    "cerr_max": 1.3285328191427145e-08,
+    "dp12_min": 5.83549822269536e-10,
+    "dp12_max": 1.960976806547048e-05,
+    "dp13_min": 0.00423792854619651,
+    "dp13_max": 0.004462367376104901,
+    "dp23_min": 0.0015272746930672138,
+    "dp23_max": 0.0016379807522770428
+  },
+  "C4_right_isolated_cerr_points": {
+    "n": 7,
+    "m3_min": 1.0036376289983824,
+    "m3_max": 1.0039366122037288,
+    "cerr_min": 1.1559597015759473e-06,
+    "cerr_max": 1.3468832938080477e-06,
+    "dp12_min": 5.2448912279685087e-05,
+    "dp12_max": 9.280804898118336e-05,
+    "dp13_min": 0.003826193884803902,
+    "dp13_max": 0.0040507270150303,
+    "dp23_min": 0.0017302141532255712,
+    "dp23_max": 0.0018415503102787482
+  },
+  "C5_terminal_tail_cerr_points": {
+    "n": 22,
+    "m3_min": 1.0039864427379532,
+    "m3_max": 1.0045096633473096,
+    "cerr_min": 2.608411948266405e-07,
+    "cerr_max": 1.9403302862675343e-06,
+    "dp12_min": 9.957938207401697e-05,
+    "dp12_max": 0.0001631020969561209,
+    "dp13_min": 0.003377669496601104,
+    "dp13_max": 0.0037885828724163574,
+    "dp23_min": 0.0018601360579644016,
+    "dp23_max": 0.0020461017222209218
+  },
+  "m3_last_all3_certified": 1.003961527470841
+}

@@ -1,0 +1,97 @@
+{
+  "o2_1_0_envelope_check": {
+    "mrn_ms": 1.5509346759472187e-07,
+    "K_ms": 16,
+    "T": 6.362671967721117,
+    "Npoly": 1848,
+    "seam_max": 5.797626989600957e-08,
+    "tol_coarse": 2e-05,
+    "n_ref_points_continuous": 200000,
+    "n_ref_points_per_segment_flow": 8016,
+    "bodies": [
+      {
+        "continuous_flow_max_dist_to_polyline": 1.937278311879873e-05,
+        "continuous_flow_max_excess_over_E_endindexed": 2.971014039788267e-07,
+        "continuous_flow_frac_exceeding_E_endindexed": 0.00021,
+        "continuous_flow_max_excess_over_E_startindexed": 1.4286256176862018e-05,
+        "segment_flow_max_dist_to_polyline": 1.9376034551675193e-05,
+        "segment_flow_max_excess_over_E_endindexed": -1.0653768776777414e-07,
+        "segment_flow_frac_exceeding_E_endindexed": 0.0,
+        "segment_flow_median_dist_over_E": 0.18747663982706336,
+        "median_E": 2.169443386003074e-05
+      },
+      {
+        "continuous_flow_max_dist_to_polyline": 1.9458363326299587e-05,
+        "continuous_flow_max_excess_over_E_endindexed": 3.7494695398558717e-07,
+        "continuous_flow_frac_exceeding_E_endindexed": 0.00141,
+        "continuous_flow_max_excess_over_E_startindexed": 1.433078353588619e-05,
+        "segment_flow_max_dist_to_polyline": 1.9710680249009888e-05,
+        "segment_flow_max_excess_over_E_endindexed": -9.827770784674392e-08,
+        "segment_flow_frac_exceeding_E_endindexed": 0.0,
+        "segment_flow_median_dist_over_E": 0.18775913118019388,
+        "median_E": 2.169443386003074e-05
+      },
+      {
+        "continuous_flow_max_dist_to_polyline": 1.9795667714830868e-05,
+        "continuous_flow_max_excess_over_E_endindexed": 1.786475632097862e-08,
+        "continuous_flow_frac_exceeding_E_endindexed": 3.5e-05,
+        "continuous_flow_max_excess_over_E_startindexed": 1.6764107746922733e-05,
+        "segment_flow_max_dist_to_polyline": 1.9719655020494532e-05,
+        "segment_flow_max_excess_over_E_endindexed": -7.639229847645778e-08,
+        "segment_flow_frac_exceeding_E_endindexed": 0.0,
+        "segment_flow_median_dist_over_E": 0.36323190539775896,
+        "median_E": 2.169443386003074e-05
+      }
+    ]
+  },
+  "phantom_orbit_cluster_bootstrap_full": {
+    "B": 10000,
+    "seed": 20261227,
+    "G_orbits": 280,
+    "rows_noncert": 304,
+    "rows_cert": 536,
+    "orbit_rows_per_orbit_min_median_max": [
+      3,
+      3.0,
+      3
+    ],
+    "method": "nonparametric orbit-cluster bootstrap resampling 280 orbit_id clusters with replacement (all rows of sampled clusters kept with multiplicity); statistics recomputed on noncert vs cert rows",
+    "d_poly3d": {
+      "obs_cliffs_delta": -0.8834568931657502,
+      "ci95": [
+        -0.9178586107178195,
+        -0.8443649758652696
+      ],
+      "p_boot": 0.00019998000199980003
+    },
+    "d_same_time": {
+      "obs_cliffs_delta": -0.5876497446975648,
+      "ci95": [
+        -0.6625416477931307,
+        -0.509069518438784
+      ],
+      "p_boot": 0.00019998000199980003
+    },
+    "Lperp_nonzero_diffprop": {
+      "obs_rd": 0.2856125731765202,
+      "ci95": [
+        0.20868714983555894,
+        0.36180947328770036
+      ],
+      "p_boot": 0.00019998000199980003
+    },
+    "BH_family3_cluster_boot_q": {
+      "mw_d_poly3d_orbitclusterboot": 0.00019998000199980003,
+      "mw_d_same_time_orbitclusterboot": 0.00019998000199980003,
+      "propdiff_Lperp_nonzero_orbitclusterboot": 0.00019998000199980003
+    }
+  },
+  "hurdle_m2_exact": {
+    "P_cond_mw_L12": 0.001921068357747716,
+    "P_cond_mw_L13": 0.6335430798306261,
+    "q_BH_m2": {
+      "cond_mw_L12": 0.003842136715495432,
+      "cond_mw_L13": 0.6335430798306261
+    }
+  }
+}

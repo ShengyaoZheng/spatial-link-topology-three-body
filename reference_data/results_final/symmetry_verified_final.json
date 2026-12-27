@@ -1,0 +1,245 @@
+{
+  "matrix_search_48_signed_permutation": {
+    "n_matrices": 48,
+    "n_random_ICs_tested": 200,
+    "random_seed": 20261227,
+    "canonical_rule": "r_new_a(0) = P r_{pi(a)}(0), v_new_a(0) = -P v_{pi(a)}(0) with pi = (1 2)(3)",
+    "n_canonical_passing": 1,
+    "unique_P": [
+      [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "det_P": 1,
+    "max_abs_residual_over_200_ICs": 0.0,
+    "general_rule_total_tuples": 192,
+    "general_rule_passing_nontrivial_only": 1,
+    "note": "Across all 192 (P, swap, eps) tuples, only the nontrivial pair above and the identity (P=I, swap=False, eps=+1) matched all 200 ICs."
+  },
+  "independent_forward_backward_DOP853_LiLiao_5_nonplanar_orbits": {
+    "orbits": [
+      {
+        "orbit_id": 139784,
+        "m3": 0.7,
+        "T_period_scale": 89.4470611151868,
+        "n_phases": 2001,
+        "t_range": [
+          -89.4470611151868,
+          89.4470611151868
+        ],
+        "max_position_deviation": 0.0,
+        "max_velocity_deviation": 0.0,
+        "rtol": 1e-13,
+        "atol": 1e-15
+      },
+      {
+        "orbit_id": 146487,
+        "m3": 1.4,
+        "T_period_scale": 113.904176830692,
+        "n_phases": 2001,
+        "t_range": [
+          -113.904176830692,
+          113.904176830692
+        ],
+        "max_position_deviation": 0.0,
+        "max_velocity_deviation": 0.0,
+        "rtol": 1e-13,
+        "atol": 1e-15
+      },
+      {
+        "orbit_id": 141642,
+        "m3": 0.8,
+        "T_period_scale": 161.674853162269,
+        "n_phases": 2001,
+        "t_range": [
+          -161.674853162269,
+          161.674853162269
+        ],
+        "max_position_deviation": 0.0,
+        "max_velocity_deviation": 0.0,
+        "rtol": 1e-13,
+        "atol": 1e-15
+      },
+      {
+        "orbit_id": 146996,
+        "m3": 1.6,
+        "T_period_scale": 155.703625707263,
+        "n_phases": 2001,
+        "t_range": [
+          -155.703625707263,
+          155.703625707263
+        ],
+        "max_position_deviation": 0.0,
+        "max_velocity_deviation": 0.0,
+        "rtol": 1e-13,
+        "atol": 1e-15
+      },
+      {
+        "orbit_id": 147694,
+        "m3": 1.9,
+        "T_period_scale": 162.716285149973,
+        "n_phases": 2001,
+        "t_range": [
+          -162.716285149973,
+          162.716285149973
+        ],
+        "max_position_deviation": 4.702023106325781e-11,
+        "max_velocity_deviation": 1.4880778422484326e-09,
+        "rtol": 1e-13,
+        "atol": 1e-15
+      }
+    ],
+    "max_pos_dev": 4.702023106325781e-11,
+    "max_vel_dev": 1.4880778422484326e-09,
+    "n_orbits_with_exact_zero_pos_dev": 4,
+    "n_phases_per_orbit": 2001,
+    "rtol": 1e-13,
+    "atol": 1e-15
+  },
+  "general_pi_rotation_reversible_symmetry_theorem_conditions": {
+    "statement": "r_a(t_c + s) = Q r_{pi(a)}(t_c - s) for a=1,2 and r_3(t_c + s) = Q r_3(t_c - s), with Q = 2 u u^T - I (det Q = +1, Q^2 = I, Q^T = Q). Simultaneous parameter reversal of both curves relative to Q C2, Q C3 preserves Lk, and det Q = +1 preserves Lk.",
+    "li_liao_special_case_u": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "li_liao_special_case_tc": 0.0,
+    "li_liao_Q": [
+      [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "ci45_entry48_liliao_label9_verification": {
+      "u": [
+        -0.4416220489869737,
+        -0.8185968953317857,
+        0.3672452706321875
+      ],
+      "tc": 16.56764588659895,
+      "tc_over_T": 0.8852101475980112,
+      "Q_matrix": [
+        [
+          -0.6099399316970939,
+          0.723020876421597,
+          -0.32436721779472466
+        ],
+        [
+          0.723020876421597,
+          0.34020175409367703,
+          -0.6012516767295801
+        ],
+        [
+          -0.32436721779472466,
+          -0.6012516767295801,
+          -0.7302618223965828
+        ]
+      ],
+      "det_Q": 1.0000000000000002,
+      "Q_transpose_minus_Q_max": 0.0,
+      "Q_squared_minus_I_max": 4.440892098500626e-16,
+      "max_position_residual_over_2001_phases": 2.5148301243008196e-10,
+      "max_velocity_residual_over_2001_phases": 6.753958194366273e-10,
+      "fixed_ez_tc0_pointwise_pos_residual_for_reference": 1.5836699173254676,
+      "best_l2_objective": 2.55534335818097e-20,
+      "ci": 45,
+      "entry": 48,
+      "S1_ID": "9",
+      "T": 18.716059606359817,
+      "closure_err_of_orbit": 1.6442077718343127e-10,
+      "L13_base": 10,
+      "L23_base": 10,
+      "Q_symmetrized_exact": [
+        [
+          -0.6099399316970939,
+          0.723020876421597,
+          -0.32436721779472466
+        ],
+        [
+          0.723020876421597,
+          0.34020175409367703,
+          -0.6012516767295801
+        ],
+        [
+          -0.32436721779472466,
+          -0.6012516767295801,
+          -0.7302618223965828
+        ]
+      ],
+      "curve_hausdorff_H_C1_QC2": 2.499685875480924e-09,
+      "curve_hausdorff_H_C3_QC3": 2.6112828976029346e-09,
+      "liliao_label45_adaptive_L13_eq_L23_wilson": {
+        "k": 34,
+        "n": 34,
+        "p": 1.0,
+        "lo": 0.8984854458466761,
+        "hi": 0.9999999999999999
+      },
+      "ci45_nontrivial_pairs_counts": {
+        "(10, 10)": 26,
+        "(12, 12)": 8
+      }
+    },
+    "ci43_entry47_liliao_label3_non_symmetric_zero_coincidence": {
+      "ci": 43,
+      "entry": 47,
+      "S1_ID": "3",
+      "global_2000_direction_pi_rotation_min_mean_rms_nearest_dist": 0.604344547673652,
+      "min_direction_Hausdorff_from_QC1_to_C2": 0.8841854318858133,
+      "adaptive_L13_eq_L23_wilson": {
+        "k": 243,
+        "n": 243,
+        "p": 1.0,
+        "lo": 0.9844375461113904,
+        "hi": 0.9999999999999999
+      },
+      "all_243_L13_and_L23_zero": true
+    },
+    "ci0_entry6_new_family_symmetry_breaking_verification": {
+      "ci": 0,
+      "entry": 6,
+      "S1_ID": "\u2013",
+      "best_pi_rotation_search_max_position_residual_2001_phases": 1.3206080192093466,
+      "note": "Best searched pi-rotation reversible symmetry on ci=0 still leaves O(1) position residual, consistent with certified L13=-28 != L23=44 at m3=1."
+    }
+  },
+  "pooled_liliao_id_metadata_group_note": {
+    "ci_list": [
+      43,
+      45
+    ],
+    "pooled_k": 277,
+    "pooled_n": 277,
+    "pooled_wilson": {
+      "k": 277,
+      "n": 277,
+      "p": 1.0,
+      "lo": 0.9863216106452903,
+      "hi": 1.0
+    },
+    "disaggregation_essential": "243 of 277 are zero-equals-zero points on non-symmetric ci=43; the remaining 34 on symmetric ci=45 have strictly nonzero equal linking numbers (10 or 12)."
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "orbits": [
+    {
+      "census_index": 0,
+      "box_radius": "84380655/137438953472",
+      "path_m3": [
+        "1097741285317/1099511627776",
+        "276120262545/274877906944"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 1,
+      "box_radius": "17299196669/1099511627776",
+      "path_m3": [
+        "1065787070661/1099511627776",
+        "141920745829/137438953472"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 2,
+      "box_radius": "397669835/1099511627776",
+      "path_m3": [
+        "1097546711491/1099511627776",
+        "1100135276987/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 3,
+      "box_radius": "22419249879/1099511627776",
+      "path_m3": [
+        "897943768565/1099511627776",
+        "284965380785/274877906944"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 4,
+      "box_radius": "1255642279/137438953472",
+      "path_m3": [
+        "272305049735/274877906944",
+        "17347840201/17179869184"
+      ],
+      "method": "Reversible half-period shooting and a separate cyclic shooting proof with angular isolation for the positive path"
+    },
+    {
+      "census_index": 5,
+      "box_radius": "427296035/1099511627776",
+      "path_m3": [
+        "274548328165/274877906944",
+        "275035721975/274877906944"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 6,
+      "box_radius": "764215557/137438953472",
+      "path_m3": [
+        "1078385611359/1099511627776",
+        "1105745528853/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a moving frame, angular isolation and a reciprocal cubic from interval traces with coverage by normalized label exchange"
+    },
+    {
+      "census_index": 7,
+      "box_radius": "568529975/137438953472",
+      "path_m3": [
+        "273028665825/274877906944",
+        "554421316603/549755813888"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 8,
+      "box_radius": "7413261203/1099511627776",
+      "path_m3": [
+        "1084923018865/1099511627776",
+        "70997778879/68719476736"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 9,
+      "box_radius": "28172125/274877906944",
+      "path_m3": [
+        "549502223845/549755813888",
+        "68733347861/68719476736"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 10,
+      "box_radius": "32744431637/1099511627776",
+      "path_m3": [
+        "1037971961969/1099511627776",
+        "588980891209/549755813888"
+      ],
+      "method": "Polynomial multiple shooting with a moving frame, angular isolation and a reciprocal cubic from interval traces"
+    },
+    {
+      "census_index": 11,
+      "box_radius": "10039950547/274877906944",
+      "path_m3": [
+        "529653992553/549755813888",
+        "1168897408559/1099511627776"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 12,
+      "box_radius": "160526639/274877906944",
+      "path_m3": [
+        "548609448231/549755813888",
+        "1100456064785/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 13,
+      "box_radius": "621322055/549755813888",
+      "path_m3": [
+        "1097485205855/1099511627776",
+        "137763735463/137438953472"
+      ],
+      "method": "Polynomial multiple shooting with a moving frame, angular isolation and a reciprocal cubic from interval traces"
+    },
+    {
+      "census_index": 14,
+      "box_radius": "3507113193/549755813888",
+      "path_m3": [
+        "539311193083/549755813888",
+        "1132185869795/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 15,
+      "box_radius": "24515296129/1099511627776",
+      "path_m3": [
+        "1054486186813/1099511627776",
+        "1153169994235/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 16,
+      "box_radius": "5329053081/68719476736",
+      "path_m3": [
+        "976783766049/1099511627776",
+        "1210426382753/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 17,
+      "box_radius": "6940171533/1099511627776",
+      "path_m3": [
+        "407391598079/549755813888",
+        "1119285985653/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 18,
+      "box_radius": "69214257/549755813888",
+      "path_m3": [
+        "1056995712153/1099511627776",
+        "17183113909/17179869184"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 19,
+      "box_radius": "1621063967/1099511627776",
+      "path_m3": [
+        "2142371383/2147483648",
+        "555984434923/549755813888"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 20,
+      "box_radius": "3690550817/137438953472",
+      "path_m3": [
+        "528005824623/549755813888",
+        "1154907772363/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 21,
+      "box_radius": "629146275/1099511627776",
+      "path_m3": [
+        "1098263006167/1099511627776",
+        "1101025736499/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 22,
+      "box_radius": "1082079601/1099511627776",
+      "path_m3": [
+        "1096922658137/1099511627776",
+        "137643481223/137438953472"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 23,
+      "box_radius": "976768421/1099511627776",
+      "path_m3": [
+        "548018438413/549755813888",
+        "1100948525475/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 24,
+      "box_radius": "257390175/549755813888",
+      "path_m3": [
+        "1098739946535/1099511627776",
+        "1101718732443/1099511627776"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 25,
+      "box_radius": "11521939271/549755813888",
+      "path_m3": [
+        "530746632233/549755813888",
+        "1170930405559/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a moving frame, angular isolation and a reciprocal cubic from interval traces"
+    },
+    {
+      "census_index": 26,
+      "box_radius": "894958485/1099511627776",
+      "path_m3": [
+        "1098443182849/1099511627776",
+        "1100853867591/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a moving frame, angular isolation and a reciprocal cubic from interval traces with coverage by normalized label exchange"
+    },
+    {
+      "census_index": 27,
+      "box_radius": "44085105507/1099511627776",
+      "path_m3": [
+        "998034621015/1099511627776",
+        "595806549443/549755813888"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 28,
+      "box_radius": "8714942973/549755813888",
+      "path_m3": [
+        "947529104149/1099511627776",
+        "281489804227/274877906944"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 29,
+      "box_radius": "3305681709/1099511627776",
+      "path_m3": [
+        "136933727879/137438953472",
+        "1103906815557/1099511627776"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 30,
+      "box_radius": "17255440771/1099511627776",
+      "path_m3": [
+        "1030117003481/1099511627776",
+        "570610377079/549755813888"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 31,
+      "box_radius": "7360826845/1099511627776",
+      "path_m3": [
+        "262430459501/274877906944",
+        "1114304375589/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 32,
+      "box_radius": "3775166897/549755813888",
+      "path_m3": [
+        "541479214235/549755813888",
+        "556692561759/549755813888"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 33,
+      "box_radius": "3891487205/549755813888",
+      "path_m3": [
+        "1078272251711/1099511627776",
+        "1119344068763/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a moving frame, angular isolation and a reciprocal cubic from interval traces"
+    },
+    {
+      "census_index": 34,
+      "box_radius": "32307603/8589934592",
+      "path_m3": [
+        "136134987657/137438953472",
+        "587155701907/549755813888"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 35,
+      "box_radius": "125225647/34359738368",
+      "path_m3": [
+        "273376003847/274877906944",
+        "288966046159/274877906944"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 36,
+      "box_radius": "2791934901/1099511627776",
+      "path_m3": [
+        "495760996871/549755813888",
+        "34448651063/34359738368"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 37,
+      "box_radius": "12093198541/1099511627776",
+      "path_m3": [
+        "999202137437/1099511627776",
+        "1184310362557/1099511627776"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 38,
+      "box_radius": "999030009/137438953472",
+      "path_m3": [
+        "1002690832857/1099511627776",
+        "1115048826589/1099511627776"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 39,
+      "box_radius": "27594351453/549755813888",
+      "path_m3": [
+        "249480672683/274877906944",
+        "1371125766395/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a moving frame, angular isolation and a reciprocal cubic from interval traces"
+    },
+    {
+      "census_index": 40,
+      "box_radius": "13038805625/1099511627776",
+      "path_m3": [
+        "923977455131/1099511627776",
+        "1139506319971/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 41,
+      "box_radius": "171386375/68719476736",
+      "path_m3": [
+        "1052014924479/1099511627776",
+        "553369358853/549755813888"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 42,
+      "box_radius": "1133766705/1099511627776",
+      "path_m3": [
+        "1098319106427/1099511627776",
+        "276418947647/274877906944"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 43,
+      "box_radius": "1609239721/274877906944",
+      "path_m3": [
+        "545708955727/549755813888",
+        "265257180201/137438953472"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 44,
+      "box_radius": "92337388401/1099511627776",
+      "path_m3": [
+        "912494155691/1099511627776",
+        "1287812229931/1099511627776"
+      ],
+      "method": "Polynomial multiple shooting with a contraction in moving coordinates and angular isolation of the three Floquet pairs"
+    },
+    {
+      "census_index": 45,
+      "box_radius": "11163479/17179869184",
+      "path_m3": [
+        "1097615519973/1099511627776",
+        "557460256791/549755813888"
+      ],
+      "method": "Polynomial multiple shooting with a moving frame, angular isolation and a reciprocal cubic from interval traces with coverage by normalized label exchange"
+    },
+    {
+      "census_index": 46,
+      "box_radius": "2159220935/1099511627776",
+      "path_m3": [
+        "548636456075/549755813888",
+        "1101717138151/1099511627776"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    },
+    {
+      "census_index": 47,
+      "box_radius": "7131322467/1099511627776",
+      "path_m3": [
+        "258710962847/274877906944",
+        "1114687637019/1099511627776"
+      ],
+      "method": "Reversible half-period shooting, a symmetric contraction, full-period uniqueness and a cubic sign test"
+    }
+  ]
+}

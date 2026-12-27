@@ -1,0 +1,378 @@
+{
+  "provenance": "Full re-run of run_04 adaptive continuation with identical numerical settings, parameters, initial u vectors and deterministic continuation control; only logging and anchor defect computation added (no manuscript files or original results modified). All counts deterministic, not i.i.d. Bernoulli draws.",
+  "n_intervals": 48,
+  "n_anchors": 48,
+  "n_anchor_ms_ok_true": 48,
+  "anchor_mrn_ms_max": 1.752598066673272e-11,
+  "anchor_mrn_ms_median": 8.081313396246514e-13,
+  "n_outer_attempts_continuation_only": 3333,
+  "n_accepted_continuation_states": 2496,
+  "n_rejected_outer_attempts": 837,
+  "n_rejected_ms_nonconvergence": 837,
+  "n_rejected_t_jump_guard": 0,
+  "n_fallback_second_newton_triggered": 1062,
+  "n_total_newton_solve_calls": 4395,
+  "outer_acceptance_fraction_descriptive": 0.7488748874887489,
+  "n_total_saved_states_including_anchors": 2544,
+  "n_directions_total": 96,
+  "directions_reaching_inner_target": 76,
+  "directions_stopping_at_step_floor": 20,
+  "directions_stopping_at_iteration_guard": 0,
+  "intervals_reaching_both_inner_targets": 34,
+  "intervals_with_true_anchor_ms_ok": 48,
+  "median_cov_down_frac": 1.0,
+  "median_cov_up_frac": 1.0,
+  "min_cov_down_frac": 0.0,
+  "min_cov_up_frac": 0.0,
+  "min_of_both_cov_median": 1.0,
+  "min_of_both_cov_min": 0.0,
+  "intervals_with_min_cov_ge_half": 41,
+  "intervals_with_min_cov_ge_quarter": 42,
+  "reproduction_vs_original": {
+    "n_intervals_exact_nonbase_sequence_match": 48,
+    "all_48_intervals_match": true,
+    "max_abs_dm3": 0.0,
+    "n_link_integer_differences": 0,
+    "details": [
+      {
+        "ci": 0,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 1,
+        "n_new_nonbase": 34,
+        "n_old_nonbase": 34,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 2,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 3,
+        "n_new_nonbase": 98,
+        "n_old_nonbase": 98,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 4,
+        "n_new_nonbase": 62,
+        "n_old_nonbase": 62,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 5,
+        "n_new_nonbase": 197,
+        "n_old_nonbase": 197,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 6,
+        "n_new_nonbase": 89,
+        "n_old_nonbase": 89,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 7,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 8,
+        "n_new_nonbase": 30,
+        "n_old_nonbase": 30,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 9,
+        "n_new_nonbase": 12,
+        "n_old_nonbase": 12,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 10,
+        "n_new_nonbase": 165,
+        "n_old_nonbase": 165,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 11,
+        "n_new_nonbase": 47,
+        "n_old_nonbase": 47,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 12,
+        "n_new_nonbase": 149,
+        "n_old_nonbase": 149,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 13,
+        "n_new_nonbase": 68,
+        "n_old_nonbase": 68,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 14,
+        "n_new_nonbase": 30,
+        "n_old_nonbase": 30,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 15,
+        "n_new_nonbase": 38,
+        "n_old_nonbase": 38,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 16,
+        "n_new_nonbase": 103,
+        "n_old_nonbase": 103,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 17,
+        "n_new_nonbase": 28,
+        "n_old_nonbase": 28,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 18,
+        "n_new_nonbase": 46,
+        "n_old_nonbase": 46,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 19,
+        "n_new_nonbase": 32,
+        "n_old_nonbase": 32,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 20,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 21,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 22,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 23,
+        "n_new_nonbase": 53,
+        "n_old_nonbase": 53,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 24,
+        "n_new_nonbase": 29,
+        "n_old_nonbase": 29,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 25,
+        "n_new_nonbase": 94,
+        "n_old_nonbase": 94,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 26,
+        "n_new_nonbase": 14,
+        "n_old_nonbase": 14,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 27,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 28,
+        "n_new_nonbase": 30,
+        "n_old_nonbase": 30,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 29,
+        "n_new_nonbase": 34,
+        "n_old_nonbase": 34,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 30,
+        "n_new_nonbase": 28,
+        "n_old_nonbase": 28,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 31,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 32,
+        "n_new_nonbase": 30,
+        "n_old_nonbase": 30,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 33,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 34,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 35,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 36,
+        "n_new_nonbase": 28,
+        "n_old_nonbase": 28,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 37,
+        "n_new_nonbase": 96,
+        "n_old_nonbase": 96,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 38,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 39,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 40,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 41,
+        "n_new_nonbase": 51,
+        "n_old_nonbase": 51,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 42,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 43,
+        "n_new_nonbase": 276,
+        "n_old_nonbase": 276,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 44,
+        "n_new_nonbase": 30,
+        "n_old_nonbase": 30,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 45,
+        "n_new_nonbase": 33,
+        "n_old_nonbase": 33,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 46,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      },
+      {
+        "ci": 47,
+        "n_new_nonbase": 26,
+        "n_old_nonbase": 26,
+        "exact_state_sequence_match": true
+      }
+    ]
+  },
+  "interval_level_outcomes": {
+    "intervals_base_all3_resolved": 32,
+    "intervals_with_ge1_pair_change": {
+      "k": 15,
+      "n": 48,
+      "p": 0.3125,
+      "wilson95": [
+        0.19945683446587817,
+        0.4533307141589159
+      ]
+    },
+    "intervals_with_ge1_pair_change_among_base_all3": {
+      "k": 12,
+      "n": 32,
+      "p": 0.375,
+      "wilson95": [
+        0.22933887309454212,
+        0.5474559264692255
+      ]
+    },
+    "intervals_all3_lock_among_base_all3": {
+      "k": 19,
+      "n": 32,
+      "p": 0.59375,
+      "wilson95": [
+        0.42260024875382873,
+        0.7448036515733456
+      ]
+    },
+    "pair_intervals_full_lock": {
+      "k": 89,
+      "n": 144,
+      "p": 0.6180555555555556,
+      "wilson95": [
+        0.5366095891532081,
+        0.6933664965213526
+      ]
+    },
+    "pair_intervals_with_change": {
+      "k": 40,
+      "n": 144,
+      "p": 0.2777777777777778,
+      "wilson95": [
+        0.21112190195613978,
+        0.35598193677409884
+      ]
+    },
+    "total_change_brackets": 183,
+    "min_change_span": 6.049114371631248e-07,
+    "median_of_per_pair_min_change_span": 0.00021711069162139163
+  }
+}

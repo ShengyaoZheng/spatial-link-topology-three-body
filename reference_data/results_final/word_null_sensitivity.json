@@ -1,0 +1,18 @@
+{
+  "topological_sequence": {
+    "n_null_removed": 3,
+    "n_orbits": 3512,
+    "n_distinct_words": 1949,
+    "n_distinct_triples": 1033,
+    "n_shared_words_ge2": 192,
+    "k_shared_multi_triple": 171
+  },
+  "reduced_topological_sequence": {
+    "n_null_removed": 7,
+    "n_orbits": 3508,
+    "n_distinct_words": 1627,
+    "n_distinct_triples": 1033,
+    "n_shared_words_ge2": 215,
+    "k_shared_multi_triple": 194
+  }
+}

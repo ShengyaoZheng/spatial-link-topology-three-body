@@ -1,0 +1,191 @@
+{
+  "n_orbits_audited": 280,
+  "n_pair_audits": 840,
+  "certified_pairs_summary": {
+    "n": 536,
+    "frac_n_unique_proj_int_eq_1": [
+      1.0,
+      0.9928840981774798,
+      1.0
+    ],
+    "frac_modal_eq_L_census": [
+      1.0,
+      0.9928840981774798,
+      1.0
+    ],
+    "median_proj_range": 0.0,
+    "p95_proj_range": 0.0,
+    "median_Lperp_nonzero_given_nonzero_Lk": 1.0,
+    "median_d_poly3d": 0.0001876861028755155,
+    "median_d_same_time": 0.4437888910701058
+  },
+  "noncertified_pairs_summary": {
+    "n": 304,
+    "frac_n_unique_proj_int_gt_1": [
+      0.0,
+      0.0,
+      0.012478692231417824
+    ],
+    "median_n_unique_proj_int": 1.0,
+    "iqr_n_unique_proj_int": [
+      1.0,
+      1.0
+    ],
+    "max_n_unique_proj_int": 1,
+    "median_proj_range": 0.0,
+    "iqr_proj_range": [
+      0.0,
+      0.0
+    ],
+    "max_proj_range": 0,
+    "frac_Lperp_nonzero": [
+      0.8303886925795053,
+      0.7823086882418245,
+      0.8696193864821803
+    ],
+    "n_Lperp_defined": 283,
+    "Lperp_abs_median_among_nonzero": 9.0,
+    "Lperp_abs_max": 1652.0,
+    "median_d_poly3d": 9.627699563393576e-07,
+    "q10_d_poly3d": 4.52217185526973e-08,
+    "median_d_same_time": 0.030841257877995076,
+    "q05_d_same_time": 0.0076921967314203445,
+    "frac_d_poly3d_lt_1e_3": [
+      1.0,
+      0.9875213077685823,
+      1.0
+    ],
+    "frac_d_poly3d_lt_1e_4": [
+      0.9967105263157895,
+      0.9816053661331768,
+      0.9994190909264019
+    ]
+  },
+  "test_proj_range_noncert_vs_cert": {
+    "n_noncert": 291,
+    "n_cert": 536,
+    "median_noncert": 0.0,
+    "median_cert": 0.0,
+    "U": 77988.0,
+    "P": 1.0,
+    "cliffs_delta_noncert_minus_cert": 0.0,
+    "cliffs_delta_95ci": [
+      0.0,
+      0.0
+    ],
+    "median_diff": 0.0,
+    "median_diff_95ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "test_n_unique_proj_int_noncert_vs_cert": {
+    "n_noncert": 304,
+    "n_cert": 536,
+    "median_noncert": 1.0,
+    "median_cert": 1.0,
+    "U": 77988.0,
+    "P": 1.424747718718853e-06,
+    "cliffs_delta_noncert_minus_cert": -0.04276315789473684,
+    "cliffs_delta_95ci": [
+      -0.06578947368421052,
+      -0.023026315789473683
+    ],
+    "median_diff": 0.0,
+    "median_diff_95ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "test_d_poly3d_noncert_vs_cert": {
+    "n_noncert": 304,
+    "n_cert": 536,
+    "median_noncert": 9.627699563393576e-07,
+    "median_cert": 0.0001876861028755155,
+    "U": 9495.0,
+    "P": 1.1537110002150614e-100,
+    "cliffs_delta_noncert_minus_cert": -0.8834568931657502,
+    "cliffs_delta_95ci": [
+      -0.9117248870777691,
+      -0.8525002454831109
+    ],
+    "median_diff": -0.00018672333291917616,
+    "median_diff_95ci": [
+      -0.00033278215022515973,
+      -0.00013044941815226735
+    ]
+  },
+  "test_d_same_time_noncert_vs_cert": {
+    "n_noncert": 304,
+    "n_cert": 536,
+    "median_noncert": 0.030841257877995076,
+    "median_cert": 0.4437888910701058,
+    "U": 33595.0,
+    "P": 1.4541548156619105e-45,
+    "cliffs_delta_noncert_minus_cert": -0.5876497446975648,
+    "cliffs_delta_95ci": [
+      -0.6502279924391202,
+      -0.5192305331893166
+    ],
+    "median_diff": -0.4129476331921107,
+    "median_diff_95ci": [
+      -0.7553002871280455,
+      -0.216939347195827
+    ]
+  },
+  "spearman_d_poly3d_vs_proj_range_noncert": {
+    "n": 304,
+    "rho": NaN,
+    "P": NaN,
+    "CI95_boot_B1000": [
+      NaN,
+      NaN
+    ]
+  },
+  "Lperp_nonzero_noncert_vs_cert_nonzeroL": {
+    "noncert_k": 235,
+    "noncert_n": 283,
+    "cert_k": 292,
+    "cert_n": 292,
+    "Fisher_P": 1.8247670224813521e-16
+  },
+  "BH_FDR_q_values": {
+    "Lperp_nonzero_noncert_vs_cert_nonzeroL": 3.6495340449627043e-16,
+    "mw_d_poly3d_noncert_vs_cert": 6.922266001290368e-100,
+    "mw_d_same_time_noncert_vs_cert": 4.3624644469857315e-45,
+    "mw_n_unique_proj_int_noncert_vs_cert": 2.1371215780782794e-06,
+    "mw_proj_range_noncert_vs_cert": 1.0,
+    "spearman_d_poly3d_vs_proj_range_noncert": 1.0
+  },
+  "finegrid_check": {
+    "n_baseline_all3_orbits": 120,
+    "k_still_all3_and_identical_triple": 105,
+    "frac_identical": [
+      0.875,
+      0.8039705979199262,
+      0.9227650272660463
+    ],
+    "frac_still_all3_cert": [
+      0.875,
+      0.8039705979199262,
+      0.9227650272660463
+    ],
+    "per_pair_fine_L_eq_base_among_fine_cert": {
+      "12": [
+        1.0,
+        0.9662560647018358,
+        0.9999999999999999
+      ],
+      "13": [
+        1.0,
+        0.9647059230708901,
+        1.0
+      ],
+      "23": [
+        1.0,
+        0.9653427619812514,
+        1.0
+      ]
+    }
+  }
+}

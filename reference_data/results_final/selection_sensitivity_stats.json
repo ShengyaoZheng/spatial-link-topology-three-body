@@ -1,0 +1,1710 @@
+{
+  "full_catalogue_10059": {
+    "n_S": 1996,
+    "n_U": 8063,
+    "n_total": 10059,
+    "gates": {
+      "Lk12": {
+        "OR_MH": 0.5393581135324453,
+        "OR_CI95": [
+          0.47086103049626715,
+          0.6178196023711595
+        ],
+        "P_CM_H_uncorrected": 2.3101483155645487e-19,
+        "chi2_uncorrected": 80.95415911945065,
+        "S_k": 1544,
+        "S_n": 1996,
+        "S_pct": 77.35470941883767,
+        "U_k": 7095,
+        "U_n": 8063,
+        "U_pct": 87.99454297407912,
+        "unresolved_S_n": 452,
+        "unresolved_U_n": 968
+      },
+      "Lk13": {
+        "OR_MH": 0.7020863755276767,
+        "OR_CI95": [
+          0.6317067138949463,
+          0.7803071708108583
+        ],
+        "P_CM_H_uncorrected": 5.2103541457285135e-11,
+        "chi2_uncorrected": 43.09656917958066,
+        "S_k": 721,
+        "S_n": 1996,
+        "S_pct": 36.122244488977955,
+        "U_k": 3745,
+        "U_n": 8063,
+        "U_pct": 46.4467319856133,
+        "unresolved_S_n": 1275,
+        "unresolved_U_n": 4318
+      },
+      "Lk23": {
+        "OR_MH": 0.690175906485704,
+        "OR_CI95": [
+          0.6208445050350168,
+          0.7672497348857049
+        ],
+        "P_CM_H_uncorrected": 6.557102853115747e-12,
+        "chi2_uncorrected": 47.1555407743619,
+        "S_k": 718,
+        "S_n": 1996,
+        "S_pct": 35.97194388777555,
+        "U_k": 3760,
+        "U_n": 8063,
+        "U_pct": 46.63276696018851,
+        "unresolved_S_n": 1278,
+        "unresolved_U_n": 4303
+      },
+      "all3": {
+        "OR_MH": 0.5936476167746553,
+        "OR_CI95": [
+          0.5291295980198709,
+          0.6660324695897909
+        ],
+        "P_CM_H_uncorrected": 3.0769268543867334e-19,
+        "chi2_uncorrected": 80.38777668877212,
+        "S_k": 479,
+        "S_n": 1996,
+        "S_pct": 23.997995991983966,
+        "U_k": 3036,
+        "U_n": 8063,
+        "U_pct": 37.653478854024556,
+        "unresolved_S_n": 1517,
+        "unresolved_U_n": 5027
+      }
+    },
+    "complete_case_nonzero": {
+      "Lk12": {
+        "OR_MH": 0.6439949114517054,
+        "OR_CI95": [
+          0.5522145433365864,
+          0.7510295608475194
+        ],
+        "P_CM_H_uncorrected": 1.5563512573088562e-08,
+        "chi2_uncorrected": 31.98165865680958,
+        "observed_rate_S_pct": 18.264248704663213,
+        "observed_rate_U_pct": 24.002818886539817,
+        "observed_R_12_13_note": "fractional imputation preserves stratum margins ns, nu"
+      },
+      "Lk13": {
+        "OR_MH": 0.5366035311735287,
+        "OR_CI95": [
+          0.4481823267850144,
+          0.6424692194657237
+        ],
+        "P_CM_H_uncorrected": 4.160809201608104e-12,
+        "chi2_uncorrected": 48.04720215312782,
+        "observed_rate_S_pct": 63.52288488210818,
+        "observed_rate_U_pct": 78.47797062750334,
+        "observed_R_12_13_note": "fractional imputation preserves stratum margins ns, nu"
+      }
+    },
+    "pattern_mixture": {
+      "Lk12": {
+        "model_definition": "Within each m3 stratum h and group g, logit(p_{g,h,miss}) = logit(p_{g,h,obs}) + alpha_g, so unresolved non-zero odds are exp(alpha_g) times resolved odds; observed stratum probabilities p_{g,h,obs} are computed from observed non-zero rates with pooled group rate where group resolved count is zero, and clipped to [1e-9, 1-1e-9] before logit transform (so logit-shift model at alpha=0 imputes 1e-9 rather than exact 0 in boundary strata). Expected 2x2 counts imputed deterministically; MH OR, Robins-Breslow-Greenland CI, and uncorrected CMH score P computed identically to complete-case CMH.",
+        "shared_shift": {
+          "grid_range_alpha": [
+            -40.0,
+            40.0
+          ],
+          "grid_n": 8001,
+          "OR_min_grid": 0.5476058577046716,
+          "OR_max_grid": 0.9819538668081328,
+          "max_P_unc_grid": 0.7598853854055161,
+          "min_P_unc_grid": 4.5756937765412344e-17,
+          "OR_eq_1_crossings": [],
+          "P_eq_0.05_crossings": [
+            3.622891659037487
+          ],
+          "RD_eq_0_crossings": [
+            2.130975905653455
+          ],
+          "limit_alpha_minus_inf_all_missing_zero": {
+            "OR_MH": 0.5540182814276936,
+            "OR_CI95": [
+              0.4797907833742026,
+              0.6397293712011695
+            ],
+            "P_CM_H_uncorrected": 2.6919209765299066e-16,
+            "chi2_uncorrected": 67.01688141541312,
+            "rate_S": 0.14128256513026052,
+            "rate_U": 0.2112117078010666,
+            "RD_pp": -6.992914267080607,
+            "implied_unresolved_S_nonzero_prob": 0.0,
+            "implied_unresolved_U_nonzero_prob": 0.0
+          },
+          "limit_alpha_plus_inf_all_missing_nonzero": {
+            "OR_MH": 0.9819538668453726,
+            "OR_CI95": [
+              0.8740500554125827,
+              1.1031786917025332
+            ],
+            "P_CM_H_uncorrected": 0.7598853858886357,
+            "chi2_uncorrected": 0.09341049175858776,
+            "rate_S": 0.36773547094188375,
+            "rate_U": 0.3312662780602753,
+            "RD_pp": 3.6469192881608437,
+            "implied_unresolved_S_nonzero_prob": 1.0,
+            "implied_unresolved_U_nonzero_prob": 1.0
+          },
+          "rows_at_alpha": {
+            "-6.0": {
+              "OR_MH": 0.5483819895340335,
+              "OR_CI95": [
+                0.47514564019184685,
+                0.6329065890700033
+              ],
+              "P_CM_H_uncorrected": 5.125072591856928e-17,
+              "rate_S": 0.14179359627678725,
+              "rate_U": 0.21327682145444557,
+              "RD_pp": -7.148322517765831,
+              "implied_unresolved_S_nonzero_prob": 0.0022566773638657677,
+              "implied_unresolved_U_nonzero_prob": 0.01720145804462276,
+              "alpha_S": -6.0,
+              "alpha_U": -6.0
+            },
+            "-2.0": {
+              "OR_MH": 0.5817967706677559,
+              "OR_CI95": [
+                0.5062497331180779,
+                0.6686176015829729
+              ],
+              "P_CM_H_uncorrected": 7.77289572647799e-15,
+              "rate_S": 0.16420613726090386,
+              "rate_U": 0.22239864314659707,
+              "RD_pp": -5.8192505885693215,
+              "implied_unresolved_S_nonzero_prob": 0.10122887162115957,
+              "implied_unresolved_U_nonzero_prob": 0.09318208645765703,
+              "alpha_S": -2.0,
+              "alpha_U": -2.0
+            },
+            "-1.0": {
+              "OR_MH": 0.6178693212589522,
+              "OR_CI95": [
+                0.5394153804226731,
+                0.7077338022024108
+              ],
+              "P_CM_H_uncorrected": 1.6933655653760579e-12,
+              "rate_S": 0.18933582734184273,
+              "rate_U": 0.23344812324607836,
+              "RD_pp": -4.411229590423563,
+              "implied_unresolved_S_nonzero_prob": 0.21219980392548266,
+              "implied_unresolved_U_nonzero_prob": 0.18521923319538203,
+              "alpha_S": -1.0,
+              "alpha_U": -1.0
+            },
+            "0.0": {
+              "OR_MH": 0.6655791064709964,
+              "OR_CI95": [
+                0.5830919599593354,
+                0.7597353031614846
+              ],
+              "P_CM_H_uncorrected": 1.0865201692796045e-09,
+              "rate_S": 0.2244355764592406,
+              "rate_U": 0.2517840802957692,
+              "RD_pp": -2.734850383652862,
+              "implied_unresolved_S_nonzero_prob": 0.36719781108992083,
+              "implied_unresolved_U_nonzero_prob": 0.33794942089337543,
+              "alpha_S": 0.0,
+              "alpha_U": 0.0
+            },
+            "1.0": {
+              "OR_MH": 0.7161032194394855,
+              "OR_CI95": [
+                0.629712061073967,
+                0.8143465126219985
+              ],
+              "P_CM_H_uncorrected": 3.1354234347068034e-07,
+              "rate_S": 0.2623396176735088,
+              "rate_U": 0.2761016656842529,
+              "RD_pp": -1.37620480107441,
+              "implied_unresolved_S_nonzero_prob": 0.5345793736201845,
+              "implied_unresolved_U_nonzero_prob": 0.5405038537315398,
+              "alpha_S": 1.0,
+              "alpha_U": 1.0
+            },
+            "2.0": {
+              "OR_MH": 0.7764780511940097,
+              "OR_CI95": [
+                0.6856457265107004,
+                0.8793435744934054
+              ],
+              "P_CM_H_uncorrected": 6.746879623828405e-05,
+              "rate_S": 0.2981655057188417,
+              "rate_U": 0.29985134257422946,
+              "RD_pp": -0.16858368553877567,
+              "implied_unresolved_S_nonzero_prob": 0.6927839588823189,
+              "implied_unresolved_U_nonzero_prob": 0.7383278669173673,
+              "alpha_S": 2.0,
+              "alpha_U": 2.0
+            },
+            "4.0": {
+              "OR_MH": 0.9075691772584776,
+              "OR_CI95": [
+                0.8061378748932471,
+                1.0217629479556536
+              ],
+              "P_CM_H_uncorrected": 0.1099047851849644,
+              "rate_S": 0.34780970498338915,
+              "rate_U": 0.3250434404631836,
+              "RD_pp": 2.276626452020553,
+              "implied_unresolved_S_nonzero_prob": 0.912009228200984,
+              "implied_unresolved_U_nonzero_prob": 0.9481665913787705,
+              "alpha_S": 4.0,
+              "alpha_U": 4.0
+            }
+          }
+        },
+        "differential_S_shift_U_MAR": {
+          "delta_star_OR_eq_1": 1.780531921477686,
+          "row_at_delta_star_OR_eq_1": {
+            "OR_MH": 0.9999999999999997,
+            "OR_CI95": [
+              0.8826519269134765,
+              1.132949432849339
+            ],
+            "P_CM_H_uncorrected": 0.9999999999999981,
+            "rate_S": 0.29066777415555334,
+            "rate_U": 0.2517840802957692,
+            "RD_pp": 3.8883693859784128,
+            "implied_unresolved_S_nonzero_prob": 0.6596745071116915,
+            "implied_unresolved_U_nonzero_prob": 0.33794942089337543,
+            "alpha_S": 1.780531921477686,
+            "alpha_U": 0.0
+          },
+          "delta_star_crude_RD_eq_0": 0.7199712541355185,
+          "row_at_delta_star_RD_eq_0": {
+            "OR_MH": 0.7874281032788074,
+            "OR_CI95": [
+              0.6920303140500292,
+              0.8959766721843851
+            ],
+            "P_CM_H_uncorrected": 0.0002715928218051078,
+            "rate_S": 0.2517840802957692,
+            "rate_U": 0.2517840802957692,
+            "RD_pp": 0.0,
+            "implied_unresolved_S_nonzero_prob": 0.4879668678547686,
+            "implied_unresolved_U_nonzero_prob": 0.33794942089337543,
+            "alpha_S": 0.7199712541355185,
+            "alpha_U": 0.0
+          },
+          "delta_P05_boundary_near_MAR": 1.2042282874763215,
+          "row_at_P05_boundary": {
+            "OR_MH": 0.8807267534616957,
+            "OR_CI95": [
+              0.7756106051165375,
+              1.0000889739595948
+            ],
+            "P_CM_H_uncorrected": 0.04999999999997192,
+            "rate_S": 0.2699392408225217,
+            "rate_U": 0.2517840802957692,
+            "RD_pp": 1.8155160526752478,
+            "implied_unresolved_S_nonzero_prob": 0.568138771419808,
+            "implied_unresolved_U_nonzero_prob": 0.33794942089337543,
+            "alpha_S": 1.2042282874763215,
+            "alpha_U": 0.0
+          },
+          "limit_delta_minus_inf": {
+            "OR_MH": 0.5540182814276936,
+            "OR_CI95": [
+              0.4797907833742026,
+              0.6397293712011695
+            ],
+            "P_CM_H_uncorrected": 2.6919209765299066e-16,
+            "chi2_uncorrected": 67.01688141541312,
+            "rate_S": 0.14128256513026052,
+            "rate_U": 0.2112117078010666,
+            "RD_pp": -6.992914267080607,
+            "implied_unresolved_S_nonzero_prob": 0.0,
+            "implied_unresolved_U_nonzero_prob": 0.33794942090887126
+          },
+          "limit_delta_plus_inf_S_all_nonzero_U_MAR": {
+            "OR_MH": 1.555172470823702,
+            "OR_CI95": [
+              1.3825571056615131,
+              1.7493392526818539
+            ],
+            "P_CM_H_uncorrected": 1.5217461136686662e-13,
+            "chi2_uncorrected": 54.5418218342767,
+            "rate_S": 0.36773547094188375,
+            "rate_U": 0.2517840802976296,
+            "RD_pp": 11.595139064425414,
+            "implied_unresolved_S_nonzero_prob": 1.0,
+            "implied_unresolved_U_nonzero_prob": 0.33794942090887126
+          }
+        },
+        "differential_S_prob_level_U_MAR": {
+          "model_definition": "U unresolved non-zero probabilities fixed at stratum MAR rates p_{U,h,obs}; unresolved S non-zero probability set to a common uniform level q_S in [0,1] across all strata (distinct from stratum-specific MAR imputation, which shares the same crude rate_S at mean q_S but different stratum composition). Exact brentq roots for MH OR=1, crude RD=0, and CMH P=0.05 along the segment between mean observed missing-S MAR probability q_S_mar_mean and OR=1 root.",
+          "q_S_mar_mean": 0.36719781108328375,
+          "q_U_mar_overall": 0.33794942090887126,
+          "row_at_q_equal_to_mar_mean": {
+            "q_S_missing": 0.36719781108328375,
+            "OR_MH": 0.7039520134774178,
+            "OR_CI95": [
+              0.6196788127925845,
+              0.7996859454428011
+            ],
+            "P_CM_H_uncorrected": 3.895941532462391e-08,
+            "rate_S": 0.22443557645773757,
+            "rate_U": 0.2517840802976296,
+            "RD_pp": -2.734850383989204
+          },
+          "q_star_OR_eq_1": 0.636376179307827,
+          "row_at_q_star_OR_eq_1": {
+            "q_S_missing": 0.636376179307827,
+            "OR_MH": 0.9999999999999865,
+            "OR_CI95": [
+              0.8856611133375069,
+              1.129100041698335
+            ],
+            "P_CM_H_uncorrected": 0.9999999999998239,
+            "rate_S": 0.28539180012381654,
+            "rate_U": 0.2517840802976296,
+            "RD_pp": 3.3607719826186933
+          },
+          "q_star_crude_RD_eq_0": 0.48796686786298393,
+          "row_at_q_star_crude_RD_eq_0": {
+            "q_S_missing": 0.48796686786298393,
+            "OR_MH": 0.8275740070038815,
+            "OR_CI95": [
+              0.7308097873759547,
+              0.9371504718451921
+            ],
+            "P_CM_H_uncorrected": 0.002508158444772015,
+            "rate_S": 0.25178408029762966,
+            "rate_U": 0.2517840802976296,
+            "RD_pp": 5.551115123125783e-15
+          },
+          "q_P05_boundary_near_MAR": 0.5400521371781788,
+          "row_at_q_P05_boundary": {
+            "q_S_missing": 0.5400521371781788,
+            "OR_MH": 0.885299145284583,
+            "OR_CI95": [
+              0.7826735995154831,
+              1.001381134008863
+            ],
+            "P_CM_H_uncorrected": 0.04999999999999913,
+            "rate_S": 0.2635789408840364,
+            "rate_U": 0.2517840802976296,
+            "RD_pp": 1.1794860586406775
+          },
+          "grid_range_q_S": [
+            0.0,
+            1.0
+          ],
+          "grid_n": 10001,
+          "OR_min_grid": 0.39781680129683,
+          "OR_max_grid": 1.555172470823702,
+          "limit_q0_S_missing_all_zero_U_MAR": {
+            "q_S_missing": 0.0,
+            "OR_MH": 0.39781680129683,
+            "OR_CI95": [
+              0.34438628286526035,
+              0.459536907444015
+            ],
+            "P_CM_H_uncorrected": 1.6931941346613733e-39,
+            "rate_S": 0.14128256513026052,
+            "rate_U": 0.2517840802976296,
+            "RD_pp": -11.050151516736909
+          },
+          "limit_q1_S_missing_all_nonzero_U_MAR": {
+            "q_S_missing": 1.0,
+            "OR_MH": 1.555172470823702,
+            "OR_CI95": [
+              1.3825571056615131,
+              1.7493392526818539
+            ],
+            "P_CM_H_uncorrected": 1.5217461136686662e-13,
+            "rate_S": 0.36773547094188375,
+            "rate_U": 0.2517840802976296,
+            "RD_pp": 11.595139064425414
+          }
+        }
+      },
+      "Lk13": {
+        "model_definition": "Within each m3 stratum h and group g, logit(p_{g,h,miss}) = logit(p_{g,h,obs}) + alpha_g, so unresolved non-zero odds are exp(alpha_g) times resolved odds; observed stratum probabilities p_{g,h,obs} are computed from observed non-zero rates with pooled group rate where group resolved count is zero, and clipped to [1e-9, 1-1e-9] before logit transform (so logit-shift model at alpha=0 imputes 1e-9 rather than exact 0 in boundary strata). Expected 2x2 counts imputed deterministically; MH OR, Robins-Breslow-Greenland CI, and uncorrected CMH score P computed identically to complete-case CMH.",
+        "shared_shift": {
+          "grid_range_alpha": [
+            -40.0,
+            40.0
+          ],
+          "grid_n": 8001,
+          "OR_min_grid": 0.526984390477092,
+          "OR_max_grid": 0.833261085937941,
+          "max_P_unc_grid": 0.018237030874992906,
+          "min_P_unc_grid": 3.8270903415242657e-34,
+          "OR_eq_1_crossings": [],
+          "P_eq_0.05_crossings": [],
+          "RD_eq_0_crossings": [],
+          "limit_alpha_minus_inf_all_missing_zero": {
+            "OR_MH": 0.5995050221988747,
+            "OR_CI95": [
+              0.5330456845143603,
+              0.6742504105799412
+            ],
+            "P_CM_H_uncorrected": 8.9867906936711e-18,
+            "chi2_uncorrected": 73.72338427532456,
+            "rate_S": 0.22945891783567135,
+            "rate_U": 0.364504526851048,
+            "RD_pp": -13.504560901537666,
+            "implied_unresolved_S_nonzero_prob": 0.0,
+            "implied_unresolved_U_nonzero_prob": 0.0
+          },
+          "limit_alpha_plus_inf_all_missing_nonzero": {
+            "OR_MH": 0.8332610863516454,
+            "OR_CI95": [
+              0.7138456305857326,
+              0.9726529214141294
+            ],
+            "P_CM_H_uncorrected": 0.01823703118532673,
+            "chi2_uncorrected": 5.573235585251386,
+            "rate_S": 0.8682364729458918,
+            "rate_U": 0.9000372069949151,
+            "RD_pp": -3.1800734049023283,
+            "implied_unresolved_S_nonzero_prob": 1.0,
+            "implied_unresolved_U_nonzero_prob": 1.0
+          },
+          "rows_at_alpha": {
+            "-6.0": {
+              "OR_MH": 0.5977123617362514,
+              "OR_CI95": [
+                0.5317655132569236,
+                0.671837602224717
+              ],
+              "P_CM_H_uncorrected": 3.917507392309596e-18,
+              "rate_S": 0.23296845193990257,
+              "rate_U": 0.36999982651065433,
+              "RD_pp": -13.703137457075176,
+              "implied_unresolved_S_nonzero_prob": 0.005494141232976933,
+              "implied_unresolved_U_nonzero_prob": 0.010261371272673793,
+              "alpha_S": -6.0,
+              "alpha_U": -6.0
+            },
+            "-2.0": {
+              "OR_MH": 0.5504193339489234,
+              "OR_CI95": [
+                0.4956447305005972,
+                0.6112471787580347
+              ],
+              "P_CM_H_uncorrected": 1.503950788000008e-29,
+              "rate_S": 0.3659072665043469,
+              "rate_U": 0.5526085754121105,
+              "RD_pp": -18.67013089077636,
+              "implied_unresolved_S_nonzero_prob": 0.21360855211190308,
+              "implied_unresolved_U_nonzero_prob": 0.3512466288901913,
+              "alpha_S": -2.0,
+              "alpha_U": -2.0
+            },
+            "-1.0": {
+              "OR_MH": 0.5303070797505114,
+              "OR_CI95": [
+                0.47804732640813885,
+                0.5882798277453715
+              ],
+              "P_CM_H_uncorrected": 4.680277836059177e-34,
+              "rate_S": 0.4852263151950779,
+              "rate_U": 0.6782604317676638,
+              "RD_pp": -19.30341165725859,
+              "implied_unresolved_S_nonzero_prob": 0.4004013530426476,
+              "implied_unresolved_U_nonzero_prob": 0.5858762995235466,
+              "alpha_S": -1.0,
+              "alpha_U": -1.0
+            },
+            "0.0": {
+              "OR_MH": 0.5308972699778726,
+              "OR_CI95": [
+                0.47551653676480804,
+                0.5927278853171892
+              ],
+              "P_CM_H_uncorrected": 1.4505640505317161e-30,
+              "rate_S": 0.6204526604092556,
+              "rate_U": 0.7853216190551715,
+              "RD_pp": -16.486895864591588,
+              "implied_unresolved_S_nonzero_prob": 0.6120968707269602,
+              "implied_unresolved_U_nonzero_prob": 0.785791619833684,
+              "alpha_S": 0.0,
+              "alpha_U": 0.0
+            },
+            "1.0": {
+              "OR_MH": 0.5645334871599342,
+              "OR_CI95": [
+                0.4992500400446228,
+                0.6383535955179303
+              ],
+              "P_CM_H_uncorrected": 1.2192900737735982e-20,
+              "rate_S": 0.7292521305346695,
+              "rate_U": 0.8490297451572517,
+              "RD_pp": -11.977761462258218,
+              "implied_unresolved_S_nonzero_prob": 0.782421374546824,
+              "implied_unresolved_U_nonzero_prob": 0.9047537830483837,
+              "alpha_S": 1.0,
+              "alpha_U": 1.0
+            },
+            "2.0": {
+              "OR_MH": 0.6252015187843424,
+              "OR_CI95": [
+                0.5454951383235482,
+                0.7165543955011539
+              ],
+              "P_CM_H_uncorrected": 6.276877620874217e-12,
+              "rate_S": 0.7957019637386666,
+              "rate_U": 0.8791086034510235,
+              "RD_pp": -8.340663971235685,
+              "implied_unresolved_S_nonzero_prob": 0.8864479369587284,
+              "implied_unresolved_U_nonzero_prob": 0.9609200253880507,
+              "alpha_S": 2.0,
+              "alpha_U": 2.0
+            },
+            "4.0": {
+              "OR_MH": 0.7159779932238021,
+              "OR_CI95": [
+                0.6159584231781952,
+                0.8322387802341681
+              ],
+              "P_CM_H_uncorrected": 1.0495432339622382e-05,
+              "rate_S": 0.8431402650997124,
+              "rate_U": 0.8968934983553671,
+              "RD_pp": -5.375323325565473,
+              "implied_unresolved_S_nonzero_prob": 0.9607121326580595,
+              "implied_unresolved_U_nonzero_prob": 0.9941297538766386,
+              "alpha_S": 4.0,
+              "alpha_U": 4.0
+            }
+          }
+        },
+        "differential_S_shift_U_MAR": {
+          "delta_star_OR_eq_1": 1.211872889286751,
+          "row_at_delta_star_OR_eq_1": {
+            "OR_MH": 0.9999999999999996,
+            "OR_CI95": [
+              0.886289155744542,
+              1.128299938590507
+            ],
+            "P_CM_H_uncorrected": 0.9999999999999926,
+            "rate_S": 0.7467927688674827,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": -3.8528850187688812,
+            "implied_unresolved_S_nonzero_prob": 0.8098810718898,
+            "implied_unresolved_U_nonzero_prob": 0.785791619833684,
+            "alpha_S": 1.211872889286751,
+            "alpha_U": 0.0
+          },
+          "delta_star_crude_RD_eq_0": 1.795836689163517,
+          "row_at_delta_star_RD_eq_0": {
+            "OR_MH": 1.262729790000719,
+            "OR_CI95": [
+              1.1122335309158846,
+              1.4335896897859726
+            ],
+            "P_CM_H_uncorrected": 0.0002502904035924885,
+            "rate_S": 0.7853216190551715,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": 0.0,
+            "implied_unresolved_S_nonzero_prob": 0.8701976091248019,
+            "implied_unresolved_U_nonzero_prob": 0.785791619833684,
+            "alpha_S": 1.795836689163517,
+            "alpha_U": 0.0
+          },
+          "delta_P05_boundary_near_MAR": 0.960781498904731,
+          "row_at_P05_boundary": {
+            "OR_MH": 0.8899965995207558,
+            "OR_CI95": [
+              0.7908439263432894,
+              1.001580616318316
+            ],
+            "P_CM_H_uncorrected": 0.04999999999999967,
+            "rate_S": 0.725787060275316,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": -5.953455877985547,
+            "implied_unresolved_S_nonzero_prob": 0.7769968410270827,
+            "implied_unresolved_U_nonzero_prob": 0.785791619833684,
+            "alpha_S": 0.960781498904731,
+            "alpha_U": 0.0
+          },
+          "limit_delta_minus_inf": {
+            "OR_MH": 0.5995050221988747,
+            "OR_CI95": [
+              0.5330456845143603,
+              0.6742504105799412
+            ],
+            "P_CM_H_uncorrected": 8.9867906936711e-18,
+            "chi2_uncorrected": 73.72338427532456,
+            "rate_S": 0.22945891783567135,
+            "rate_U": 0.364504526851048,
+            "RD_pp": -13.504560901537666,
+            "implied_unresolved_S_nonzero_prob": 0.0,
+            "implied_unresolved_U_nonzero_prob": 0.7857916198336838
+          },
+          "limit_delta_plus_inf_S_all_nonzero_U_MAR": {
+            "OR_MH": 2.2314311581467274,
+            "OR_CI95": [
+              1.9304138367696113,
+              2.579387341048316
+            ],
+            "P_CM_H_uncorrected": 7.821193511266483e-30,
+            "chi2_uncorrected": 128.71698531523052,
+            "rate_S": 0.8682364729458918,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": 8.29148538907203,
+            "implied_unresolved_S_nonzero_prob": 1.0,
+            "implied_unresolved_U_nonzero_prob": 0.7857916198336838
+          }
+        },
+        "differential_S_prob_level_U_MAR": {
+          "model_definition": "U unresolved non-zero probabilities fixed at stratum MAR rates p_{U,h,obs}; unresolved S non-zero probability set to a common uniform level q_S in [0,1] across all strata (distinct from stratum-specific MAR imputation, which shares the same crude rate_S at mean q_S but different stratum composition). Exact brentq roots for MH OR=1, crude RD=0, and CMH P=0.05 along the segment between mean observed missing-S MAR probability q_S_mar_mean and OR=1 root.",
+          "q_S_mar_mean": 0.6120968707018621,
+          "q_U_mar_overall": 0.7857916198336838,
+          "row_at_q_equal_to_mar_mean": {
+            "q_S_missing": 0.6120968707018621,
+            "OR_MH": 0.5316624097996461,
+            "OR_CI95": [
+              0.47727223218938103,
+              0.5922509187205464
+            ],
+            "P_CM_H_uncorrected": 1.79095354815995e-32,
+            "rate_S": 0.6204526603932236,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": -16.486895866194796
+          },
+          "q_star_OR_eq_1": 0.8176021508823424,
+          "row_at_q_star_OR_eq_1": {
+            "q_S_missing": 0.8176021508823424,
+            "OR_MH": 1.0000000000000004,
+            "OR_CI95": [
+              0.8887888640688971,
+              1.1251266081597562
+            ],
+            "P_CM_H_uncorrected": 0.9999999999999998,
+            "rate_S": 0.7517248208291515,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": -3.359679822602002
+          },
+          "q_star_crude_RD_eq_0": 0.8701976091248018,
+          "row_at_q_star_crude_RD_eq_0": {
+            "q_S_missing": 0.8701976091248018,
+            "OR_MH": 1.2143366080724651,
+            "OR_CI95": [
+              1.0740226350004385,
+              1.3729816762235534
+            ],
+            "P_CM_H_uncorrected": 0.001478747613187039,
+            "rate_S": 0.7853216190551714,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": -1.1102230246251565e-14
+          },
+          "q_P05_boundary_near_MAR": 0.7846266329248233,
+          "row_at_q_P05_boundary": {
+            "q_S_missing": 0.7846266329248233,
+            "OR_MH": 0.8934591570654101,
+            "OR_CI95": [
+              0.7960188908393622,
+              1.0028270365572582
+            ],
+            "P_CM_H_uncorrected": 0.049999999999999975,
+            "rate_S": 0.7306608000897543,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": -5.466081896541719
+          },
+          "grid_range_q_S": [
+            0.0,
+            1.0
+          ],
+          "grid_n": 10001,
+          "OR_min_grid": 0.08900000291809759,
+          "OR_max_grid": 2.2314311581467274,
+          "limit_q0_S_missing_all_zero_U_MAR": {
+            "q_S_missing": 0.0,
+            "OR_MH": 0.08900000291809759,
+            "OR_CI95": [
+              0.07881974606024691,
+              0.1004951286365076
+            ],
+            "P_CM_H_uncorrected": 0.0,
+            "rate_S": 0.22945891783567135,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": -55.58627012195001
+          },
+          "limit_q1_S_missing_all_nonzero_U_MAR": {
+            "q_S_missing": 1.0,
+            "OR_MH": 2.2314311581467274,
+            "OR_CI95": [
+              1.9304138367696113,
+              2.579387341048316
+            ],
+            "P_CM_H_uncorrected": 7.821193511266483e-30,
+            "rate_S": 0.8682364729458918,
+            "rate_U": 0.7853216190551715,
+            "RD_pp": 8.29148538907203
+          }
+        }
+      }
+    },
+    "ipw_mar": {
+      "point_estimates": {
+        "Lk12": {
+          "OR_MH": 0.7070912758055734,
+          "OR_CI95": [
+            0.6213089219166051,
+            0.8047173550607128
+          ],
+          "P_CM_H_uncorrected": 1.439451048859578e-07,
+          "chi2_uncorrected": 27.669081658117996,
+          "rate_S": 0.24800268836754524,
+          "rate_U": 0.26983833355390585,
+          "RD_pp": -2.183564518636061
+        },
+        "Lk13": {
+          "OR_MH": 0.5660225460791097,
+          "OR_CI95": [
+            0.5055225911066915,
+            0.6337630173332071
+          ],
+          "P_CM_H_uncorrected": 7.557986153524962e-24,
+          "chi2_uncorrected": 101.3890652318821,
+          "rate_S": 0.6598149022424091,
+          "rate_U": 0.8033265739922814,
+          "RD_pp": -14.351167174987223
+        }
+      },
+      "bootstrap_B": 500,
+      "seed": 20261227,
+      "bootstrap": {
+        "Lk12": {
+          "OR_CI95_percentile": [
+            0.6064152533101769,
+            0.8089963109957327
+          ],
+          "RD_CI95_percentile_pp": [
+            -4.519075112302017,
+            -0.009501385999659995
+          ],
+          "P_two_sided_bootstrap_add1": 0.003992015968063872,
+          "tail_count_min": 0,
+          "count_OR_ge_1": 0,
+          "valid_reps": 500
+        },
+        "Lk13": {
+          "OR_CI95_percentile": [
+            0.45363866644365636,
+            0.6892579910438316
+          ],
+          "RD_CI95_percentile_pp": [
+            -18.523670724416963,
+            -10.623265112916748
+          ],
+          "P_two_sided_bootstrap_add1": 0.003992015968063872,
+          "tail_count_min": 0,
+          "count_OR_ge_1": 0,
+          "valid_reps": 500
+        }
+      },
+      "covariates_and_settings": "logistic P(resolved=1) fitted separately within S and U on 20 m3 indicators + log10(T_off_x), energy, z0_off_x, vx_off_x (all pre-integration, zero missing); L2 penalty 0.5 on non-intercept coefficients; positivity floor p_hat >= 0.05; Hajek normalization to group-stratum n within each m3 stratum; stratified bootstrap (within group x m3 cells) resamples."
+    }
+  },
+  "curve_certified_9882": {
+    "n_S": 1917,
+    "n_U": 7965,
+    "n_total": 9882,
+    "gates": {
+      "Lk12": {
+        "OR_MH": 0.5988558292317179,
+        "OR_CI95": [
+          0.5163131676235373,
+          0.6945945342736202
+        ],
+        "P_CM_H_uncorrected": 1.131224833346661e-11,
+        "chi2_uncorrected": 46.08689726840001,
+        "S_k": 1544,
+        "S_n": 1917,
+        "S_pct": 80.54251434533124,
+        "U_k": 7095,
+        "U_n": 7965,
+        "U_pct": 89.07721280602637,
+        "unresolved_S_n": 373,
+        "unresolved_U_n": 870
+      },
+      "Lk13": {
+        "OR_MH": 0.7327259164034302,
+        "OR_CI95": [
+          0.6585381192043078,
+          0.8152713607800739
+        ],
+        "P_CM_H_uncorrected": 1.144908937876699e-08,
+        "chi2_uncorrected": 32.57821495256514,
+        "S_k": 721,
+        "S_n": 1917,
+        "S_pct": 37.610850286906626,
+        "U_k": 3745,
+        "U_n": 7965,
+        "U_pct": 47.01820464532329,
+        "unresolved_S_n": 1196,
+        "unresolved_U_n": 4220
+      },
+      "Lk23": {
+        "OR_MH": 0.720072923172492,
+        "OR_CI95": [
+          0.6470248327012312,
+          0.8013680286759588
+        ],
+        "P_CM_H_uncorrected": 1.8000532314508927e-09,
+        "chi2_uncorrected": 36.178940343244534,
+        "S_k": 718,
+        "S_n": 1917,
+        "S_pct": 37.45435576421492,
+        "U_k": 3760,
+        "U_n": 7965,
+        "U_pct": 47.20652856246077,
+        "unresolved_S_n": 1199,
+        "unresolved_U_n": 4205
+      },
+      "all3": {
+        "OR_MH": 0.6154707381830063,
+        "OR_CI95": [
+          0.5481506481772406,
+          0.6910586183180999
+        ],
+        "P_CM_H_uncorrected": 1.2368395611426124e-16,
+        "chi2_uncorrected": 68.55027295857626,
+        "S_k": 479,
+        "S_n": 1917,
+        "S_pct": 24.98695878977569,
+        "U_k": 3036,
+        "U_n": 7965,
+        "U_pct": 38.11676082862524,
+        "unresolved_S_n": 1438,
+        "unresolved_U_n": 4929
+      }
+    },
+    "complete_case_nonzero": {
+      "Lk12": {
+        "OR_MH": 0.6439949114517054,
+        "OR_CI95": [
+          0.5522145433365864,
+          0.7510295608475194
+        ],
+        "P_CM_H_uncorrected": 1.5563512573088562e-08,
+        "chi2_uncorrected": 31.98165865680958,
+        "observed_rate_S_pct": 18.264248704663213,
+        "observed_rate_U_pct": 24.002818886539817,
+        "observed_R_12_13_note": "fractional imputation preserves stratum margins ns, nu"
+      },
+      "Lk13": {
+        "OR_MH": 0.5366035311735287,
+        "OR_CI95": [
+          0.4481823267850144,
+          0.6424692194657237
+        ],
+        "P_CM_H_uncorrected": 4.160809201608104e-12,
+        "chi2_uncorrected": 48.04720215312782,
+        "observed_rate_S_pct": 63.52288488210818,
+        "observed_rate_U_pct": 78.47797062750334,
+        "observed_R_12_13_note": "fractional imputation preserves stratum margins ns, nu"
+      }
+    },
+    "pattern_mixture": {
+      "Lk12": {
+        "model_definition": "Within each m3 stratum h and group g, logit(p_{g,h,miss}) = logit(p_{g,h,obs}) + alpha_g, so unresolved non-zero odds are exp(alpha_g) times resolved odds; observed stratum probabilities p_{g,h,obs} are computed from observed non-zero rates with pooled group rate where group resolved count is zero, and clipped to [1e-9, 1-1e-9] before logit transform (so logit-shift model at alpha=0 imputes 1e-9 rather than exact 0 in boundary strata). Expected 2x2 counts imputed deterministically; MH OR, Robins-Breslow-Greenland CI, and uncorrected CMH score P computed identically to complete-case CMH.",
+        "shared_shift": {
+          "grid_range_alpha": [
+            -40.0,
+            40.0
+          ],
+          "grid_n": 8001,
+          "OR_min_grid": 0.5640849751873145,
+          "OR_max_grid": 0.8812848438689032,
+          "max_P_unc_grid": 0.044042648646313846,
+          "min_P_unc_grid": 1.832347220834989e-15,
+          "OR_eq_1_crossings": [],
+          "P_eq_0.05_crossings": [],
+          "RD_eq_0_crossings": [
+            2.611696468123752
+          ],
+          "limit_alpha_minus_inf_all_missing_zero": {
+            "OR_MH": 0.5708774825883455,
+            "OR_CI95": [
+              0.4941685915167152,
+              0.6594937552104283
+            ],
+            "P_CM_H_uncorrected": 1.0012269824881581e-14,
+            "chi2_uncorrected": 59.89367496720183,
+            "rate_S": 0.14710485133020346,
+            "rate_U": 0.2138104205900816,
+            "RD_pp": -6.670556925987814,
+            "implied_unresolved_S_nonzero_prob": 0.0,
+            "implied_unresolved_U_nonzero_prob": 0.0
+          },
+          "limit_alpha_plus_inf_all_missing_nonzero": {
+            "OR_MH": 0.8812848438815366,
+            "OR_CI95": [
+              0.7798411189308617,
+              0.9959246277242799
+            ],
+            "P_CM_H_uncorrected": 0.04404264866973454,
+            "chi2_uncorrected": 4.054926021421393,
+            "rate_S": 0.34167970787689095,
+            "rate_U": 0.32303829252981797,
+            "RD_pp": 1.8641415347072976,
+            "implied_unresolved_S_nonzero_prob": 1.0,
+            "implied_unresolved_U_nonzero_prob": 1.0
+          },
+          "rows_at_alpha": {
+            "-6.0": {
+              "OR_MH": 0.5647966040855813,
+              "OR_CI95": [
+                0.4891468272472752,
+                0.6521461169068267
+              ],
+              "P_CM_H_uncorrected": 2.0177232293850153e-15,
+              "rate_S": 0.14760897844755963,
+              "rate_U": 0.21589195004075576,
+              "RD_pp": -6.828297159319613,
+              "implied_unresolved_S_nonzero_prob": 0.002590916042819751,
+              "implied_unresolved_U_nonzero_prob": 0.01905676100530981,
+              "alpha_S": -6.0,
+              "alpha_U": -6.0
+            },
+            "-2.0": {
+              "OR_MH": 0.5954904543313767,
+              "OR_CI95": [
+                0.5177102848720496,
+                0.6849562227403497
+              ],
+              "P_CM_H_uncorrected": 1.5060676397389512e-13,
+              "rate_S": 0.16962967465946518,
+              "rate_U": 0.22466626239370005,
+              "RD_pp": -5.503658773423487,
+              "implied_unresolved_S_nonzero_prob": 0.11576430649381973,
+              "implied_unresolved_U_nonzero_prob": 0.09938710340898957,
+              "alpha_S": -2.0,
+              "alpha_U": -2.0
+            },
+            "-1.0": {
+              "OR_MH": 0.6284566612773193,
+              "OR_CI95": [
+                0.5479153671697041,
+                0.7208371926927651
+              ],
+              "P_CM_H_uncorrected": 1.5974213960066496e-11,
+              "rate_S": 0.19403270625836486,
+              "rate_U": 0.23513768880393332,
+              "RD_pp": -4.1104982545568465,
+              "implied_unresolved_S_nonzero_prob": 0.24118149570317818,
+              "implied_unresolved_U_nonzero_prob": 0.1952548176130219,
+              "alpha_S": -1.0,
+              "alpha_U": -1.0
+            },
+            "0.0": {
+              "OR_MH": 0.6705277353326579,
+              "OR_CI95": [
+                0.5861703456217642,
+                0.7670252294551579
+              ],
+              "P_CM_H_uncorrected": 3.908538575115281e-09,
+              "rate_S": 0.2272327563421108,
+              "rate_U": 0.2521751962663638,
+              "RD_pp": -2.494243992425302,
+              "implied_unresolved_S_nonzero_prob": 0.41181017133465514,
+              "implied_unresolved_U_nonzero_prob": 0.3512361359328597,
+              "alpha_S": 0.0,
+              "alpha_U": 0.0
+            },
+            "1.0": {
+              "OR_MH": 0.7100391336466655,
+              "OR_CI95": [
+                0.6223627616896765,
+                0.8100670579019799
+              ],
+              "P_CM_H_uncorrected": 3.1516901699167035e-07,
+              "rate_S": 0.2610775481759505,
+              "rate_U": 0.27428244779930777,
+              "RD_pp": -1.3204899623357247,
+              "implied_unresolved_S_nonzero_prob": 0.5857524392849791,
+              "implied_unresolved_U_nonzero_prob": 0.5536318353120533,
+              "alpha_S": 1.0,
+              "alpha_U": 1.0
+            },
+            "2.0": {
+              "OR_MH": 0.7508648212679001,
+              "OR_CI95": [
+                0.6601437164335889,
+                0.8540533913790486
+              ],
+              "P_CM_H_uncorrected": 1.3207892959904566e-05,
+              "rate_S": 0.29050585606616797,
+              "rate_U": 0.2954839494363934,
+              "RD_pp": -0.49780933702254226,
+              "implied_unresolved_S_nonzero_prob": 0.73699658466178,
+              "implied_unresolved_U_nonzero_prob": 0.7477352382308888,
+              "alpha_S": 2.0,
+              "alpha_U": 2.0
+            },
+            "4.0": {
+              "OR_MH": 0.8355897907879274,
+              "OR_CI95": [
+                0.7380981694291505,
+                0.9459585830012452
+              ],
+              "P_CM_H_uncorrected": 0.004759029805900049,
+              "rate_S": 0.3278496402865148,
+              "rate_U": 0.3176238565581567,
+              "RD_pp": 1.0225783728358084,
+              "implied_unresolved_S_nonzero_prob": 0.9289216097298898,
+              "implied_unresolved_U_nonzero_prob": 0.9504299051559982,
+              "alpha_S": 4.0,
+              "alpha_U": 4.0
+            }
+          }
+        },
+        "differential_S_shift_U_MAR": {
+          "delta_star_OR_eq_1": 2.0894074763677484,
+          "row_at_delta_star_OR_eq_1": {
+            "OR_MH": 0.999999999999996,
+            "OR_CI95": [
+              0.8802385402904556,
+              1.1360556874390189
+            ],
+            "P_CM_H_uncorrected": 0.9999999999999453,
+            "rate_S": 0.29283896432156714,
+            "rate_U": 0.2521751962663638,
+            "RD_pp": 4.066376805520333,
+            "implied_unresolved_S_nonzero_prob": 0.7489873849985097,
+            "implied_unresolved_U_nonzero_prob": 0.3512361359328597,
+            "alpha_S": 2.0894074763677484,
+            "alpha_U": 0.0
+          },
+          "delta_star_crude_RD_eq_0": 0.7276866132560634,
+          "row_at_delta_star_RD_eq_0": {
+            "OR_MH": 0.7791577508605672,
+            "OR_CI95": [
+              0.6829110067708385,
+              0.8889691258553916
+            ],
+            "P_CM_H_uncorrected": 0.00019723370527131875,
+            "rate_S": 0.2521751962663639,
+            "rate_U": 0.2521751962663638,
+            "RD_pp": 1.1102230246251565e-14,
+            "implied_unresolved_S_nonzero_prob": 0.5399996011866476,
+            "implied_unresolved_U_nonzero_prob": 0.3512361359328597,
+            "alpha_S": 0.7276866132560634,
+            "alpha_U": 0.0
+          },
+          "delta_P05_boundary_near_MAR": 1.3408319501757537,
+          "row_at_P05_boundary": {
+            "OR_MH": 0.8782112473962536,
+            "OR_CI95": [
+              0.771303440176427,
+              0.9999371905781564
+            ],
+            "P_CM_H_uncorrected": 0.049999999999994375,
+            "rate_S": 0.27173421185714786,
+            "rate_U": 0.2521751962663638,
+            "RD_pp": 1.9559015590784046,
+            "implied_unresolved_S_nonzero_prob": 0.6405214051746713,
+            "implied_unresolved_U_nonzero_prob": 0.3512361359328597,
+            "alpha_S": 1.3408319501757537,
+            "alpha_U": 0.0
+          },
+          "limit_delta_minus_inf": {
+            "OR_MH": 0.5708774825883455,
+            "OR_CI95": [
+              0.4941685915167152,
+              0.6594937552104283
+            ],
+            "P_CM_H_uncorrected": 1.0012269824881581e-14,
+            "chi2_uncorrected": 59.89367496720183,
+            "rate_S": 0.14710485133020346,
+            "rate_U": 0.2138104205900816,
+            "RD_pp": -6.670556925987814,
+            "implied_unresolved_S_nonzero_prob": 0.0,
+            "implied_unresolved_U_nonzero_prob": 0.3512361359501011
+          },
+          "limit_delta_plus_inf_S_all_nonzero_U_MAR": {
+            "OR_MH": 1.3362906414839637,
+            "OR_CI95": [
+              1.1822223730371955,
+              1.5104372233542918
+            ],
+            "P_CM_H_uncorrected": 3.6382134911931266e-06,
+            "chi2_uncorrected": 21.446595879609845,
+            "rate_S": 0.34167970787689095,
+            "rate_U": 0.2521751962682471,
+            "RD_pp": 8.950451160864386,
+            "implied_unresolved_S_nonzero_prob": 1.0,
+            "implied_unresolved_U_nonzero_prob": 0.3512361359501011
+          }
+        },
+        "differential_S_prob_level_U_MAR": {
+          "model_definition": "U unresolved non-zero probabilities fixed at stratum MAR rates p_{U,h,obs}; unresolved S non-zero probability set to a common uniform level q_S in [0,1] across all strata (distinct from stratum-specific MAR imputation, which shares the same crude rate_S at mean q_S but different stratum composition). Exact brentq roots for MH OR=1, crude RD=0, and CMH P=0.05 along the segment between mean observed missing-S MAR probability q_S_mar_mean and OR=1 root.",
+          "q_S_mar_mean": 0.4118101713319742,
+          "q_U_mar_overall": 0.3512361359501011,
+          "row_at_q_equal_to_mar_mean": {
+            "q_S_missing": 0.4118101713319742,
+            "OR_MH": 0.7031251120220258,
+            "OR_CI95": [
+              0.6170970226230129,
+              0.8011461812837299
+            ],
+            "P_CM_H_uncorrected": 7.654733127411838e-08,
+            "rate_S": 0.22723275634158913,
+            "rate_U": 0.2521751962682471,
+            "RD_pp": -2.4942439926657958
+          },
+          "q_star_OR_eq_1": 0.7282145003653133,
+          "row_at_q_star_OR_eq_1": {
+            "q_S_missing": 0.7282145003653133,
+            "OR_MH": 0.9999999999999999,
+            "OR_CI95": [
+              0.8825299675317204,
+              1.1331059984249852
+            ],
+            "P_CM_H_uncorrected": 0.9999999999999982,
+            "rate_S": 0.288797083274002,
+            "rate_U": 0.2521751962682471,
+            "RD_pp": 3.6621887005754914
+          },
+          "q_star_crude_RD_eq_0": 0.5399996011963258,
+          "row_at_q_star_crude_RD_eq_0": {
+            "q_S_missing": 0.5399996011963258,
+            "OR_MH": 0.8135827205106039,
+            "OR_CI95": [
+              0.7159343932647672,
+              0.9245495807164623
+            ],
+            "P_CM_H_uncorrected": 0.001397222047823659,
+            "rate_S": 0.25217519626824697,
+            "rate_U": 0.2521751962682471,
+            "RD_pp": -1.1102230246251565e-14
+          },
+          "q_P05_boundary_near_MAR": 0.612756344300984,
+          "row_at_q_P05_boundary": {
+            "q_S_missing": 0.612756344300984,
+            "OR_MH": 0.8819179732855745,
+            "OR_CI95": [
+              0.777037135189559,
+              1.000955136351875
+            ],
+            "P_CM_H_uncorrected": 0.049999999999999795,
+            "rate_S": 0.2663318291206401,
+            "rate_U": 0.2521751962682471,
+            "RD_pp": 1.4156632852392992
+          },
+          "grid_range_q_S": [
+            0.0,
+            1.0
+          ],
+          "grid_n": 10001,
+          "OR_min_grid": 0.4156215984219478,
+          "OR_max_grid": 1.3362906414839637,
+          "limit_q0_S_missing_all_zero_U_MAR": {
+            "q_S_missing": 0.0,
+            "OR_MH": 0.4156215984219478,
+            "OR_CI95": [
+              0.35961731463927865,
+              0.4803475974122282
+            ],
+            "P_CM_H_uncorrected": 1.21387490123914e-35,
+            "rate_S": 0.14710485133020346,
+            "rate_U": 0.2521751962682471,
+            "RD_pp": -10.507034493804362
+          },
+          "limit_q1_S_missing_all_nonzero_U_MAR": {
+            "q_S_missing": 1.0,
+            "OR_MH": 1.3362906414839637,
+            "OR_CI95": [
+              1.1822223730371955,
+              1.5104372233542918
+            ],
+            "P_CM_H_uncorrected": 3.6382134911931266e-06,
+            "rate_S": 0.34167970787689095,
+            "rate_U": 0.2521751962682471,
+            "RD_pp": 8.950451160864386
+          }
+        }
+      },
+      "Lk13": {
+        "model_definition": "Within each m3 stratum h and group g, logit(p_{g,h,miss}) = logit(p_{g,h,obs}) + alpha_g, so unresolved non-zero odds are exp(alpha_g) times resolved odds; observed stratum probabilities p_{g,h,obs} are computed from observed non-zero rates with pooled group rate where group resolved count is zero, and clipped to [1e-9, 1-1e-9] before logit transform (so logit-shift model at alpha=0 imputes 1e-9 rather than exact 0 in boundary strata). Expected 2x2 counts imputed deterministically; MH OR, Robins-Breslow-Greenland CI, and uncorrected CMH score P computed identically to complete-case CMH.",
+        "shared_shift": {
+          "grid_range_alpha": [
+            -40.0,
+            40.0
+          ],
+          "grid_n": 8001,
+          "OR_min_grid": 0.5343092131906266,
+          "OR_max_grid": 0.8065451140896001,
+          "max_P_unc_grid": 0.005510753470662726,
+          "min_P_unc_grid": 1.9919893053540412e-31,
+          "OR_eq_1_crossings": [],
+          "P_eq_0.05_crossings": [],
+          "RD_eq_0_crossings": [],
+          "limit_alpha_minus_inf_all_missing_zero": {
+            "OR_MH": 0.6208710198341535,
+            "OR_CI95": [
+              0.5516553423181308,
+              0.6987711233794255
+            ],
+            "P_CM_H_uncorrected": 1.96221819881033e-15,
+            "chi2_uncorrected": 63.102530868888394,
+            "rate_S": 0.2389149713093375,
+            "rate_U": 0.3689893283113622,
+            "RD_pp": -13.007435700202471,
+            "implied_unresolved_S_nonzero_prob": 0.0,
+            "implied_unresolved_U_nonzero_prob": 0.0
+          },
+          "limit_alpha_plus_inf_all_missing_nonzero": {
+            "OR_MH": 0.8065451144564042,
+            "OR_CI95": [
+              0.6906110529749345,
+              0.941941225601995
+            ],
+            "P_CM_H_uncorrected": 0.00551075356783561,
+            "chi2_uncorrected": 7.703706930737312,
+            "rate_S": 0.8628064684402713,
+            "rate_U": 0.8988072818581293,
+            "RD_pp": -3.600081341785799,
+            "implied_unresolved_S_nonzero_prob": 1.0,
+            "implied_unresolved_U_nonzero_prob": 1.0
+          },
+          "rows_at_alpha": {
+            "-6.0": {
+              "OR_MH": 0.6187636519069414,
+              "OR_CI95": [
+                0.550086878332916,
+                0.6960145242539308
+              ],
+              "P_CM_H_uncorrected": 9.059919848674193e-16,
+              "rate_S": 0.2423934327325481,
+              "rate_U": 0.37444309084267474,
+              "RD_pp": -13.204965811012665,
+              "implied_unresolved_S_nonzero_prob": 0.005575426879845117,
+              "implied_unresolved_U_nonzero_prob": 0.010293653687654966,
+              "alpha_S": -6.0,
+              "alpha_U": -6.0
+            },
+            "-2.0": {
+              "OR_MH": 0.5636608719128517,
+              "OR_CI95": [
+                0.5067903551893003,
+                0.6269132300414072
+              ],
+              "P_CM_H_uncorrected": 1.30834105744549e-26,
+              "rate_S": 0.3736462712902464,
+              "rate_U": 0.5554755368753836,
+              "RD_pp": -18.182926558513724,
+              "implied_unresolved_S_nonzero_prob": 0.21595309537073776,
+              "implied_unresolved_U_nonzero_prob": 0.35198167090341936,
+              "alpha_S": -2.0,
+              "alpha_U": -2.0
+            },
+            "-1.0": {
+              "OR_MH": 0.5396284473939638,
+              "OR_CI95": [
+                0.48556043737326293,
+                0.5997170255717678
+              ],
+              "P_CM_H_uncorrected": 3.0335822249511165e-31,
+              "rate_S": 0.4908038910079514,
+              "rate_U": 0.6798169475815227,
+              "RD_pp": -18.901305657357128,
+              "implied_unresolved_S_nonzero_prob": 0.40373834369752754,
+              "implied_unresolved_U_nonzero_prob": 0.5866687174139407,
+              "alpha_S": -1.0,
+              "alpha_U": -1.0
+            },
+            "0.0": {
+              "OR_MH": 0.5366761671410999,
+              "OR_CI95": [
+                0.479740080533426,
+                0.6003694918652805
+              ],
+              "P_CM_H_uncorrected": 1.2735420361484027e-28,
+              "rate_S": 0.6230910365045026,
+              "rate_U": 0.7856292813602819,
+              "RD_pp": -16.25382448557793,
+              "implied_unresolved_S_nonzero_prob": 0.6157738436280363,
+              "implied_unresolved_U_nonzero_prob": 0.7863832289181625,
+              "alpha_S": 0.0,
+              "alpha_U": 0.0
+            },
+            "1.0": {
+              "OR_MH": 0.5662208695166092,
+              "OR_CI95": [
+                0.49978904512706546,
+                0.6414827939948837
+              ],
+              "P_CM_H_uncorrected": 6.847904202949991e-20,
+              "rate_S": 0.7291618599862882,
+              "rate_U": 0.8485469089456238,
+              "RD_pp": -11.938504895933555,
+              "implied_unresolved_S_nonzero_prob": 0.7857887003291927,
+              "implied_unresolved_U_nonzero_prob": 0.9051365236378897,
+              "alpha_S": 1.0,
+              "alpha_U": 1.0
+            },
+            "2.0": {
+              "OR_MH": 0.6211176708242568,
+              "OR_CI95": [
+                0.5410741933144126,
+                0.7130023308762259
+              ],
+              "P_CM_H_uncorrected": 5.392355451173738e-12,
+              "rate_S": 0.7936762868659865,
+              "rate_U": 0.8782264361226922,
+              "RD_pp": -8.455014925670579,
+              "implied_unresolved_S_nonzero_prob": 0.889195185553592,
+              "implied_unresolved_U_nonzero_prob": 0.9611548729187784,
+              "alpha_S": 2.0,
+              "alpha_U": 2.0
+            },
+            "4.0": {
+              "OR_MH": 0.7021535035313914,
+              "OR_CI95": [
+                0.6034744377150981,
+                0.8169683945323355
+              ],
+              "P_CM_H_uncorrected": 3.508795761668919e-06,
+              "rate_S": 0.8394858218471198,
+              "rate_U": 0.8957268544806637,
+              "RD_pp": -5.624103263354385,
+              "implied_unresolved_S_nonzero_prob": 0.9626206692984354,
+              "implied_unresolved_U_nonzero_prob": 0.9941858758148072,
+              "alpha_S": 4.0,
+              "alpha_U": 4.0
+            }
+          }
+        },
+        "differential_S_shift_U_MAR": {
+          "delta_star_OR_eq_1": 1.2263240386170426,
+          "row_at_delta_star_OR_eq_1": {
+            "OR_MH": 1.0000000000000002,
+            "OR_CI95": [
+              0.8844877844629007,
+              1.1305978641720233
+            ],
+            "P_CM_H_uncorrected": 0.9999999999999971,
+            "rate_S": 0.7473116571132599,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": -3.831762424702201,
+            "implied_unresolved_S_nonzero_prob": 0.8148799721455847,
+            "implied_unresolved_U_nonzero_prob": 0.7863832289181625,
+            "alpha_S": 1.2263240386170426,
+            "alpha_U": 0.0
+          },
+          "delta_star_crude_RD_eq_0": 1.8343972997038804,
+          "row_at_delta_star_RD_eq_0": {
+            "OR_MH": 1.2600376211378725,
+            "OR_CI95": [
+              1.1075591983101296,
+              1.4335078514134787
+            ],
+            "P_CM_H_uncorrected": 0.00035371726683919796,
+            "rate_S": 0.7856292813602819,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": 0.0,
+            "implied_unresolved_S_nonzero_prob": 0.8762971006418564,
+            "implied_unresolved_U_nonzero_prob": 0.7863832289181625,
+            "alpha_S": 1.8343972997038804,
+            "alpha_U": 0.0
+          },
+          "delta_P05_boundary_near_MAR": 0.9620669577815859,
+          "row_at_P05_boundary": {
+            "OR_MH": 0.8883469478050845,
+            "OR_CI95": [
+              0.7878384009891982,
+              1.0016778804939586
+            ],
+            "P_CM_H_uncorrected": 0.04999999999999976,
+            "rate_S": 0.7259021059072992,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": -5.972717545298267,
+            "implied_unresolved_S_nonzero_prob": 0.7805638269433888,
+            "implied_unresolved_U_nonzero_prob": 0.7863832289181625,
+            "alpha_S": 0.9620669577815859,
+            "alpha_U": 0.0
+          },
+          "limit_delta_minus_inf": {
+            "OR_MH": 0.6208710198341535,
+            "OR_CI95": [
+              0.5516553423181308,
+              0.6987711233794255
+            ],
+            "P_CM_H_uncorrected": 1.96221819881033e-15,
+            "chi2_uncorrected": 63.102530868888394,
+            "rate_S": 0.2389149713093375,
+            "rate_U": 0.3689893283113622,
+            "RD_pp": -13.007435700202471,
+            "implied_unresolved_S_nonzero_prob": 0.0,
+            "implied_unresolved_U_nonzero_prob": 0.7863832289181625
+          },
+          "limit_delta_plus_inf_S_all_nonzero_U_MAR": {
+            "OR_MH": 2.1276757334859466,
+            "OR_CI95": [
+              1.8396060533603409,
+              2.4608551480876293
+            ],
+            "P_CM_H_uncorrected": 2.7177443451259017e-26,
+            "chi2_uncorrected": 112.54251398985573,
+            "rate_S": 0.8628064684402713,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": 7.717718707998944,
+            "implied_unresolved_S_nonzero_prob": 1.0,
+            "implied_unresolved_U_nonzero_prob": 0.7863832289181625
+          }
+        },
+        "differential_S_prob_level_U_MAR": {
+          "model_definition": "U unresolved non-zero probabilities fixed at stratum MAR rates p_{U,h,obs}; unresolved S non-zero probability set to a common uniform level q_S in [0,1] across all strata (distinct from stratum-specific MAR imputation, which shares the same crude rate_S at mean q_S but different stratum composition). Exact brentq roots for MH OR=1, crude RD=0, and CMH P=0.05 along the segment between mean observed missing-S MAR probability q_S_mar_mean and OR=1 root.",
+          "q_S_mar_mean": 0.6157738436046251,
+          "q_U_mar_overall": 0.7863832289181625,
+          "row_at_q_equal_to_mar_mean": {
+            "q_S_missing": 0.6157738436046251,
+            "OR_MH": 0.5378881018090621,
+            "OR_CI95": [
+              0.48187660925432974,
+              0.6004101558601567
+            ],
+            "P_CM_H_uncorrected": 3.021666897929357e-30,
+            "rate_S": 0.6230910364898964,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": -16.25382448703855
+          },
+          "q_star_OR_eq_1": 0.8217763095014695,
+          "row_at_q_star_OR_eq_1": {
+            "q_S_missing": 0.8217763095014695,
+            "OR_MH": 1.0,
+            "OR_CI95": [
+              0.886879667358797,
+              1.1275486819740552
+            ],
+            "P_CM_H_uncorrected": 0.9999999999999977,
+            "rate_S": 0.7516142233509427,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": -3.4015058009339127
+          },
+          "q_star_crude_RD_eq_0": 0.8762971006418564,
+          "row_at_q_star_crude_RD_eq_0": {
+            "q_S_missing": 0.8762971006418564,
+            "OR_MH": 1.2174881993392355,
+            "OR_CI95": [
+              1.0742995626630065,
+              1.3797618160208305
+            ],
+            "P_CM_H_uncorrected": 0.0015681750275484657,
+            "rate_S": 0.7856292813602819,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": 0.0
+          },
+          "q_P05_boundary_near_MAR": 0.7874123222119879,
+          "row_at_q_P05_boundary": {
+            "q_S_missing": 0.7874123222119879,
+            "OR_MH": 0.8916810043293479,
+            "OR_CI95": [
+              0.7928036571787977,
+              1.0028901939115047
+            ],
+            "P_CM_H_uncorrected": 0.04999999999999041,
+            "rate_S": 0.7301748238735197,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": -5.545445748676214
+          },
+          "grid_range_q_S": [
+            0.0,
+            1.0
+          ],
+          "grid_n": 10001,
+          "OR_min_grid": 0.0938883657631026,
+          "OR_max_grid": 2.1276757334859466,
+          "limit_q0_S_missing_all_zero_U_MAR": {
+            "q_S_missing": 0.0,
+            "OR_MH": 0.0938883657631026,
+            "OR_CI95": [
+              0.08307997290548863,
+              0.10610288999123854
+            ],
+            "P_CM_H_uncorrected": 0.0,
+            "rate_S": 0.2389149713093375,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": -54.67143100509444
+          },
+          "limit_q1_S_missing_all_nonzero_U_MAR": {
+            "q_S_missing": 1.0,
+            "OR_MH": 2.1276757334859466,
+            "OR_CI95": [
+              1.8396060533603409,
+              2.4608551480876293
+            ],
+            "P_CM_H_uncorrected": 2.7177443451259017e-26,
+            "rate_S": 0.8628064684402713,
+            "rate_U": 0.7856292813602819,
+            "RD_pp": 7.717718707998944
+          }
+        }
+      }
+    },
+    "ipw_mar": {
+      "point_estimates": {
+        "Lk12": {
+          "OR_MH": 0.7611230662651487,
+          "OR_CI95": [
+            0.6687976381927797,
+            0.8661937317336598
+          ],
+          "P_CM_H_uncorrected": 3.536106339544207e-05,
+          "chi2_uncorrected": 17.105429856163465,
+          "rate_S": 0.26319031580242785,
+          "rate_U": 0.27444577309478296,
+          "RD_pp": -1.1255457292355109
+        },
+        "Lk13": {
+          "OR_MH": 0.5641376496919414,
+          "OR_CI95": [
+            0.5029071754296731,
+            0.6328231199486076
+          ],
+          "P_CM_H_uncorrected": 2.0904714403327396e-23,
+          "chi2_uncorrected": 99.37401851269297,
+          "rate_S": 0.6593432286110373,
+          "rate_U": 0.8036145357300215,
+          "RD_pp": -14.427130711898418
+        }
+      },
+      "bootstrap_B": 500,
+      "seed": 20261227,
+      "bootstrap": {
+        "Lk12": {
+          "OR_CI95_percentile": [
+            0.6495234054929203,
+            0.8758433181653489
+          ],
+          "RD_CI95_percentile_pp": [
+            -3.561050065115265,
+            1.0446419960103783
+          ],
+          "P_two_sided_bootstrap_add1": 0.003992015968063872,
+          "tail_count_min": 0,
+          "count_OR_ge_1": 0,
+          "valid_reps": 500
+        },
+        "Lk13": {
+          "OR_CI95_percentile": [
+            0.44686720906556543,
+            0.6851366359476563
+          ],
+          "RD_CI95_percentile_pp": [
+            -19.02383704059412,
+            -10.565335734890619
+          ],
+          "P_two_sided_bootstrap_add1": 0.003992015968063872,
+          "tail_count_min": 0,
+          "count_OR_ge_1": 0,
+          "valid_reps": 500
+        }
+      },
+      "covariates_and_settings": "logistic P(resolved=1) fitted separately within S and U on 20 m3 indicators + log10(T_off_x), energy, z0_off_x, vx_off_x (all pre-integration, zero missing); L2 penalty 0.5 on non-intercept coefficients; positivity floor p_hat >= 0.05; Hajek normalization to group-stratum n within each m3 stratum; stratified bootstrap (within group x m3 cells) resamples."
+    }
+  },
+  "projection_audit_table_S3_by_pair": {
+    "12": {
+      "S_unresolved": {
+        "Lperp_nonzero_k": 5,
+        "Lperp_nonzero_n": 7,
+        "modal12_nonzero_k": 6,
+        "modal12_nonzero_n": 8
+      },
+      "S_resolved": {
+        "Lperp_nonzero_k": 6,
+        "Lperp_nonzero_n": 41,
+        "modal12_nonzero_k": 6,
+        "modal12_nonzero_n": 41
+      },
+      "U_unresolved": {
+        "Lperp_nonzero_k": 15,
+        "Lperp_nonzero_n": 16,
+        "modal12_nonzero_k": 17,
+        "modal12_nonzero_n": 19
+      },
+      "U_resolved": {
+        "Lperp_nonzero_k": 57,
+        "Lperp_nonzero_n": 203,
+        "modal12_nonzero_k": 57,
+        "modal12_nonzero_n": 203
+      }
+    },
+    "13": {
+      "S_unresolved": {
+        "Lperp_nonzero_k": 23,
+        "Lperp_nonzero_n": 29,
+        "modal12_nonzero_k": 23,
+        "modal12_nonzero_n": 29
+      },
+      "S_resolved": {
+        "Lperp_nonzero_k": 16,
+        "Lperp_nonzero_n": 24,
+        "modal12_nonzero_k": 16,
+        "modal12_nonzero_n": 24
+      },
+      "U_unresolved": {
+        "Lperp_nonzero_k": 85,
+        "Lperp_nonzero_n": 101,
+        "modal12_nonzero_k": 86,
+        "modal12_nonzero_n": 103
+      },
+      "U_resolved": {
+        "Lperp_nonzero_k": 98,
+        "Lperp_nonzero_n": 122,
+        "modal12_nonzero_k": 98,
+        "modal12_nonzero_n": 122
+      }
+    },
+    "23": {
+      "S_unresolved": {
+        "Lperp_nonzero_k": 21,
+        "Lperp_nonzero_n": 26,
+        "modal12_nonzero_k": 21,
+        "modal12_nonzero_n": 26
+      },
+      "S_resolved": {
+        "Lperp_nonzero_k": 18,
+        "Lperp_nonzero_n": 27,
+        "modal12_nonzero_k": 18,
+        "modal12_nonzero_n": 27
+      },
+      "U_unresolved": {
+        "Lperp_nonzero_k": 86,
+        "Lperp_nonzero_n": 104,
+        "modal12_nonzero_k": 87,
+        "modal12_nonzero_n": 106
+      },
+      "U_resolved": {
+        "Lperp_nonzero_k": 97,
+        "Lperp_nonzero_n": 119,
+        "modal12_nonzero_k": 97,
+        "modal12_nonzero_n": 119
+      }
+    },
+    "all": {
+      "S_unresolved": {
+        "Lperp_nonzero_k": 49,
+        "Lperp_nonzero_n": 62,
+        "modal12_nonzero_k": 50,
+        "modal12_nonzero_n": 63
+      },
+      "S_resolved": {
+        "Lperp_nonzero_k": 40,
+        "Lperp_nonzero_n": 92,
+        "modal12_nonzero_k": 40,
+        "modal12_nonzero_n": 92
+      },
+      "U_unresolved": {
+        "Lperp_nonzero_k": 186,
+        "Lperp_nonzero_n": 221,
+        "modal12_nonzero_k": 190,
+        "modal12_nonzero_n": 228
+      },
+      "U_resolved": {
+        "Lperp_nonzero_k": 252,
+        "Lperp_nonzero_n": 444,
+        "modal12_nonzero_k": 252,
+        "modal12_nonzero_n": 444
+      }
+    }
+  }
+}
