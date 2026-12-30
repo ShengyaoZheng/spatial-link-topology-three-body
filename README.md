@@ -1,17 +1,16 @@
-# Linking topology of three-dimensional periodic three-body orbits: reproducibility package
+# Linking topology of spatial three-body orbits: reproducibility package
 
 This repository contains the custom analysis code and bundled public/derived input data required to reproduce the numerical results, statistical analyses, tables, and figures reported in the manuscript:
 
-**Linking topology of three-dimensional periodic three-body orbits: symmetry, symbolic words, and reconnection in linearly stable mass intervals**
+**Linking topology of spatial three-body orbits: symmetry selection, syzygy non-uniqueness, and collision-free reconnection**
 
 - **Public repository:** https://github.com/ShengyaoZheng/spatial-link-topology-three-body
-- **Citable version:** tag and GitHub Release `v1.0.0` (`https://github.com/ShengyaoZheng/spatial-link-topology-three-body/releases/tag/v1.0.0`)
+- **Citable version:** tag and GitHub Release `v1.0.1` (`https://github.com/ShengyaoZheng/spatial-link-topology-three-body/releases/tag/v1.0.1`)
 
 - **Author:** Shengyao Zheng (single author, also corresponding author)
 - **Affiliation:** School of Public Health, Anhui Medical University, 81 Meishan Road, Hefei, Anhui 230032, China
 - **ORCID:** 0009-0003-0271-2909
 - **Email:** 15357702870@163.com
-- **Target journal:** *Communications in Nonlinear Science and Numerical Simulation* (Elsevier)
 - **Code license:** MIT License (`LICENSE`); bundled third-party public datasets remain subject to their original licenses and citation requirements (Section 4).
 
 ## 1. What this package reproduces
